@@ -4,6 +4,7 @@ import { listBatches, listIdeas, topIdeas, type IdeaRow } from "@/modules/editor
 import { textProviders } from "@/providers/text";
 import { CRITERIA, CRITERIA_LABEL, type Criterion } from "@/schemas/editorial";
 import { generateAction, importIdeasAction, produceAction } from "./actions";
+import { autoAction } from "../production/render-actions";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +28,7 @@ function IdeaCard({ r, providers, rank }: { r: IdeaRow; providers: string[]; ran
         <form action={produceAction.bind(null, r.id)} style={{ display: "flex", gap: 8, marginTop: 8 }}>
           <select name="provider">{providers.map((p) => <option key={p}>{p}</option>)}</select>
           <button>Écrire le scénario</button>
+          <button formAction={autoAction.bind(null, r.id)} title="scénario, voix, rendu et montage sans intervention">Tout produire</button>
         </form>
       )}
     </div>

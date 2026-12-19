@@ -23,8 +23,10 @@ La base est créée dans `storage/studio.db` au premier lancement. Les médias v
 | 2. Création éditoriale : veille, laboratoire d'idées, scénarisation, découpage JSON | ✅ testée |
 | 3. Production : personnages, décors, voix | ✅ testée (connecteurs images/vidéo IA payants : non branchés) |
 | 4. Montage : rendu par scène, synchronisation, sous-titres, SRT, export, contrôle qualité | ✅ testée |
-| 5. Analytics | à faire |
-| 6. Automatisation, coûts, multi-vidéos | à faire |
+| 5. Analytics : publications, relevés 1 h / 24 h / 7 j, comparaisons | ✅ testée |
+| 6. Automatisation : file de productions, production automatique, budgets, tentatives, coûts | ✅ testée |
+
+Rapport complet : [RAPPORT.md](RAPPORT.md).
 
 ## Phase 2 : laboratoire d'idées et scénarios
 

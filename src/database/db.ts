@@ -93,6 +93,17 @@ const MIGRATIONS = [
      provider TEXT NOT NULL, kind TEXT NOT NULL, quantity REAL NOT NULL,
      estimated_eur REAL NOT NULL DEFAULT 0, actual_eur REAL, request_id TEXT,
      created_at TEXT NOT NULL DEFAULT (datetime('now')));`,
+  `ALTER TABLE publications ADD COLUMN hook_type TEXT NOT NULL DEFAULT '';
+   ALTER TABLE publications ADD COLUMN created_at TEXT NOT NULL DEFAULT '';
+   CREATE UNIQUE INDEX publications_url ON publications(url);
+   CREATE TABLE snapshots (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     publication_id INTEGER NOT NULL REFERENCES publications(id) ON DELETE CASCADE,
+     checkpoint TEXT NOT NULL CHECK (checkpoint IN ('1h','24h','7j','autre')),
+     taken_at TEXT NOT NULL DEFAULT (datetime('now')),
+     views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, saves INTEGER,
+     avg_watch_s REAL, completion_rate REAL, new_followers INTEGER);
+   CREATE TABLE settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);`,
 ];
 
 let cached: DatabaseSync | null = null;
