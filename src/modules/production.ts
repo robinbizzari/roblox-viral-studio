@@ -13,7 +13,7 @@ const run = promisify(execFile);
 const ROOT = process.cwd();
 const STORAGE = resolve(ROOT, "storage");
 const ENGINE = resolve(ROOT, "engine");
-const PY = process.env.RVS_PYTHON ?? "python3";
+const PY = process.env.RVS_PYTHON ?? (existsSync(resolve(ROOT, ".venv/bin/python")) ? resolve(ROOT, ".venv/bin/python") : "python3");
 const rel = (p: string) => relative(STORAGE, p);
 
 export type SceneRender = { id: number; project_id: number; scene_id: string; version: number; status: "en_cours" | "ok" | "echec"; clip_path: string | null; duration_s: number | null; error: string | null; validated: number; created_at: string };

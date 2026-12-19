@@ -8,3 +8,4 @@ storage/exports/
 storage/projects/
 __pycache__/
 storage/models/
+.venv/
