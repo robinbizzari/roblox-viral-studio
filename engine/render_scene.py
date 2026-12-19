@@ -52,6 +52,7 @@ def look(l):
     return p
 
 TIME = re.compile(r"\b(\d{1,2}):(\d{2})\b")
+TAG = re.compile(r"\[([^\]:]{1,40}):\s*([^\]]{1,12})\]")  # [Nom: valeur] → statut affiché au-dessus de la tête
 
 # ---------- audio ----------
 def read_wav(p):
@@ -108,6 +109,8 @@ def main(job_path):
     scale = 1.55 if len(visible) <= 2 else 1.25
     pos = {n: x for n, x in zip(visible, xs)}
     sp_expr, other_expr = expressions(sc["emotion"])
+    tags = {n.strip(): v.strip() for n, v in TAG.findall(sc["action"] + " " + sc["visual_prompt"])}
+    act = TAG.sub("", act)
     tm = TIME.search(act); clock = f"{int(tm.group(1))}:{tm.group(2)}" if tm else None
     tower = clock and any(k in act for k in ("clocher", "horloge", "tour"))
     alarm = clock and not tower
@@ -155,6 +158,7 @@ def main(job_path):
             talking = speaker == n
             m = float(cur["env"][min(int((tt - cur["t0"]) * fps), len(cur["env"]) - 1)]) if talking and tt <= cur["t1"] else 0
             st = {"expr": sp_expr if talking else other_expr, "mouth": m}
+            if n in tags: st.update(tag=tags[n], glow=0.6 if talking else 0.3)
             if "casserole" in act and n == visible[0]: st["arms"] = "up"
             if "flacon" in act and talking: st["arms"] = "point"
             info = draw_char(c, cast[n], pos[n], 1720, scale * (1.06 if talking else 1), tt, st)

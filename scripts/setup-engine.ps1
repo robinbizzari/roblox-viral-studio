@@ -9,7 +9,7 @@ foreach ($cmd in "python", "node", "ffmpeg") {
 
 if (-not (Test-Path ".venv\Scripts\python.exe")) { python -m venv .venv }
 & .venv\Scripts\python.exe -m pip install --upgrade pip | Out-Null
-& .venv\Scripts\python.exe -m pip install pycairo kokoro-onnx soundfile opencv-python-headless numpy
+& .venv\Scripts\python.exe -m pip install pycairo kokoro-onnx piper-tts soundfile opencv-python-headless numpy
 if ($LASTEXITCODE -ne 0) { throw "Échec de l'installation des paquets Python" }
 
 $models = "storage\models\kokoro"
@@ -19,6 +19,19 @@ foreach ($f in "kokoro-v1.0.onnx", "voices-v1.0.bin") {
   if (-not (Test-Path $dest) -or (Get-Item $dest).Length -eq 0) {
     Write-Host "Téléchargement de $f…"
     Invoke-WebRequest "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f" -OutFile $dest
+  }
+}
+
+# Voix Piper (celles de la vidéo publiée)
+$piper = "storage\models\piper"
+New-Item -ItemType Directory -Force $piper | Out-Null
+foreach ($v in "tom", "siwis", "upmc") {
+  foreach ($ext in "onnx", "onnx.json") {
+    $dest = Join-Path $piper "fr_FR-$v-medium.$ext"
+    if (-not (Test-Path $dest) -or (Get-Item $dest).Length -eq 0) {
+      Write-Host "Téléchargement de la voix $v ($ext)…"
+      Invoke-WebRequest "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/$v/medium/fr_FR-$v-medium.$ext" -OutFile $dest
+    }
   }
 }
 
@@ -33,5 +46,5 @@ foreach ($w in "Black", "Bold") {
   }
 }
 
-& .venv\Scripts\python.exe -c "import cairo, kokoro_onnx, cv2; print('Python OK')"
+& .venv\Scripts\python.exe -c "import cairo, kokoro_onnx, piper, cv2; print('Python OK')"
 Write-Host "Moteur prêt."

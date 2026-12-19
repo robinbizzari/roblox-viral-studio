@@ -11,7 +11,7 @@ const story = (scenes: object[]) => ({ title: "T", hook: "h", hooks: ["a", "b", 
 test("personnages : identité stable, créés une seule fois, modifiables", () => {
   const d = openDb(":memory:");
   assert.deepEqual(defaultCharacter("Jade"), defaultCharacter("Jade"), "même nom → même personnage");
-  assert.equal(defaultCharacter("Maman").voice.blend[0][1], 1, "voix féminine pour Maman");
+  assert.equal((defaultCharacter("Maman").voice as { model: string }).model, "fr_FR-siwis-medium", "voix féminine pour Maman");
   assert.equal(defaultCharacter("la petite Jade").look.size, 0.75);
   const a = ensureCharacter(d, "Sam"), b = ensureCharacter(d, "sam");
   assert.equal(a.id, b.id, "insensible à la casse, pas de doublon");

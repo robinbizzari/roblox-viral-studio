@@ -6,9 +6,13 @@
 //   npm run worker -- full <production_id>        → scènes manquantes puis assemblage
 //   npm run worker -- queue <id,id,...>            → enchaîne « full » sur plusieurs productions
 //   npm run worker -- auto <idée_id> [fournisseur] → scénario + rendu + montage, sans intervention
+//   npm run worker -- daily <n> [fournisseur]       → 10 nouvelles idées, puis produit les n meilleures (tâche planifiée)
+import { existsSync, readFileSync } from "node:fs";
 import { openDb } from "../src/database/db.ts";
+// le worker tourne hors de Next : on charge .env nous-mêmes (clé Gemini, etc.)
+if (existsSync(".env")) for (const l of readFileSync(".env", "utf8").split(/\r?\n/)) { const m = /^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$/.exec(l); if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, ""); }
 import { renderScene, missingScenes, assemble } from "../src/modules/production.ts";
-import { getStory, produceFromIdea } from "../src/modules/editorial.ts";
+import { getStory, produceFromIdea, generateIdeas, topIdeas } from "../src/modules/editorial.ts";
 import { getSettings } from "../src/modules/analytics.ts";
 import { textProvider } from "../src/providers/text/index.ts";
 
@@ -40,6 +44,16 @@ try {
     }
     process.exit(0);
   }
+  if (cmd === "daily") {
+    const prov = textProvider(s), n = Math.max(1, Math.min(10, Number(p) || 2));
+    const batch = await generateIdeas(d, prov, "Lot automatique du jour", 10);
+    console.log(`${new Date().toISOString()} lot ${batch} (${prov.name}) : production des ${n} meilleures idées`);
+    for (const r of topIdeas(d, batch, n)) {
+      try { pid = await produceFromIdea(d, prov, r.id); console.log(`idée ${r.id} (${r.total}/100) → production ${pid}`); await full(); }
+      catch (e) { console.error(`idée ${r.id} : ${(e as Error).message}`); } // une erreur n'arrête pas le lot
+    }
+    process.exit(0);
+  }
   if (cmd === "auto") {
     pid = await produceFromIdea(d, textProvider(s), Number(p));
     console.log(`idée ${p} → production ${pid}`);
@@ -49,5 +63,5 @@ try {
   else if (cmd === "missing" || cmd === "full") { for (const id of missingScenes(d, pid)) await scene(id); }
   else if (cmd === "all") { for (const sc of getStory(d, pid)?.story.scenes ?? []) await scene(sc.scene_id); }
   if (cmd === "final" || cmd === "full") { const { qc } = await assemble(d, pid); console.log(`rendu final : ${qc.ok ? "contrôle qualité OK" : "contrôle qualité en échec"}`); for (const c of qc.checks) console.log(`  ${c.ok ? "✓" : "✗"} ${c.name} — ${c.detail}`); }
-  if (!["scene", "missing", "all", "final", "full", "queue", "auto"].includes(cmd ?? "")) { console.error("Usage : npm run worker -- scene <id> <scene_id> | missing <id> | all <id> | final <id> | full <id>"); process.exit(1); }
+  if (!["scene", "missing", "all", "final", "full", "queue", "auto", "daily"].includes(cmd ?? "")) { console.error("Usage : npm run worker -- scene <id> <scene_id> | missing <id> | all <id> | final <id> | full <id>"); process.exit(1); }
 } catch (e) { console.error((e as Error).message); process.exit(1); }

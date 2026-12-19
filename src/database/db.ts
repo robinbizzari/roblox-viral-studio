@@ -104,6 +104,16 @@ const MIGRATIONS = [
      views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, saves INTEGER,
      avg_watch_s REAL, completion_rate REAL, new_followers INTEGER);
    CREATE TABLE settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);`,
+  // Voix par défaut passées de Kokoro à Piper (celles de la vidéo publiée)
+  `UPDATE characters SET voice = CASE
+     WHEN voice LIKE '%am_michael%' THEN '{"engine":"piper","model":"fr_FR-tom-medium","speed":0.82}'
+     WHEN voice LIKE '%[["ff_siwis",1]],"speed":1.15%' THEN '{"engine":"piper","model":"fr_FR-siwis-medium","speed":0.75}'
+     WHEN voice LIKE '%[["ff_siwis",1]]%' THEN '{"engine":"piper","model":"fr_FR-siwis-medium","speed":0.85}'
+     WHEN voice LIKE '%0.65]]%' THEN '{"engine":"piper","model":"fr_FR-upmc-medium","speaker":1,"speed":1.2}'
+     WHEN voice LIKE '%am_onyx%' THEN '{"engine":"piper","model":"fr_FR-upmc-medium","speaker":1,"speed":0.95}'
+     WHEN voice LIKE '%am_fenrir%' THEN '{"engine":"piper","model":"fr_FR-upmc-medium","speaker":0,"speed":0.9}'
+     WHEN voice LIKE '%bm_george%' THEN '{"engine":"piper","model":"fr_FR-tom-medium","speed":0.95}'
+     ELSE voice END WHERE voice NOT LIKE '%"engine"%';`,
 ];
 
 let cached: DatabaseSync | null = null;

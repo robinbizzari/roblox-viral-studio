@@ -6,7 +6,8 @@ export type Look = {
   hat?: "" | "top" | "cap" | "beret" | "police" | "chef"; outfit?: "" | "hoodie" | "suit" | "tie" | "track" | "apron" | "police";
   glasses?: boolean; mustache?: boolean; beard?: boolean; size?: number; seed?: number;
 };
-export type Voice = { blend: [string, number][]; speed: number };
+/** Piper (par défaut : les voix de la vidéo publiée) ou Kokoro. speed : Piper = étirement (plus grand = plus lent), Kokoro = vitesse. */
+export type Voice = { engine?: "piper"; model: string; speaker?: number | null; speed: number } | { engine?: "kokoro"; blend: [string, number][]; speed: number };
 export type Character = { id: number; name: string; description: string; look: Look; voice: Voice; created_at: string; uses?: number };
 
 export const NARRATOR = "narrateur";
@@ -16,14 +17,17 @@ export const HATS = ["", "top", "cap", "beret", "police", "chef"] as const;
 export const OUTFITS = ["", "hoodie", "suit", "tie", "track", "apron", "police"] as const;
 
 // Voix Kokoro (locales, gratuites) : mélanges testés pour rester intelligibles en français.
+// Voix par défaut : Piper, celles de la Partie 1 publiée (choix de Robin). Kokoro reste disponible.
 export const VOICE_PRESETS: Record<string, Voice> = {
-  "Garçon (narrateur)": { blend: [["ff_siwis", 0.5], ["am_michael", 0.5]], speed: 1.05 },
-  "Homme grave": { blend: [["ff_siwis", 0.4], ["am_onyx", 0.6]], speed: 0.95 },
-  "Homme âgé": { blend: [["ff_siwis", 0.35], ["am_onyx", 0.65]], speed: 0.85 },
-  "Homme vif": { blend: [["ff_siwis", 0.5], ["am_fenrir", 0.5]], speed: 1.0 },
-  "Homme posé": { blend: [["ff_siwis", 0.5], ["bm_george", 0.5]], speed: 1.0 },
-  "Femme": { blend: [["ff_siwis", 1]], speed: 1.05 },
-  "Enfant": { blend: [["ff_siwis", 1]], speed: 1.15 },
+  "Garçon (narrateur)": { engine: "piper", model: "fr_FR-tom-medium", speed: 0.82 },
+  "Homme grave": { engine: "piper", model: "fr_FR-upmc-medium", speaker: 1, speed: 0.95 },
+  "Homme âgé": { engine: "piper", model: "fr_FR-upmc-medium", speaker: 1, speed: 1.2 },
+  "Homme vif": { engine: "piper", model: "fr_FR-upmc-medium", speaker: 0, speed: 0.9 },
+  "Homme posé": { engine: "piper", model: "fr_FR-tom-medium", speed: 0.95 },
+  "Femme": { engine: "piper", model: "fr_FR-siwis-medium", speed: 0.85 },
+  "Enfant": { engine: "piper", model: "fr_FR-siwis-medium", speed: 0.75 },
+  "Homme (Kokoro)": { engine: "kokoro", blend: [["ff_siwis", 0.4], ["am_onyx", 0.6]], speed: 0.95 },
+  "Femme (Kokoro)": { engine: "kokoro", blend: [["ff_siwis", 1]], speed: 1.05 },
 };
 
 const FEMALE = /\b(maman|m[eè]re|madame|mme|fille|s(oe|œ)ur|grand-m[eè]re|mamie|prof d'anglais|boulang[eè]re|reine|jade|lina|l[eé]a|emma|chlo[eé]|sarah|in[eè]s|mila|camille|manon|zo[eé]|julie|lucie|nina|clara|alice|ma[iï]a|lou)\b/i;

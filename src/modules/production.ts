@@ -70,7 +70,7 @@ export async function renderScene(d: DatabaseSync, pid: number, sceneId: string)
     const names = [...new Set([...sc.characters, ...lines.map((l) => l.who)])];
     const cast = Object.fromEntries(names.map((n) => { const c = ensureCharacter(d, n); if (n.toLowerCase() !== NARRATOR) markUsage(d, c.id, pid); return [n, c]; }));
     const t0 = Date.now();
-    const tts = await py("tts.py", { outdir: join(dir, "voix"), lines: lines.map((l, i) => ({ id: `l${i}`, text: l.text, voice: cast[l.who].voice.blend, speed: cast[l.who].voice.speed })) }, dir);
+    const tts = await py("tts.py", { outdir: join(dir, "voix"), lines: lines.map((l, i) => ({ id: `l${i}`, text: l.text, voice: cast[l.who].voice })) }, dir);
     const clip = join(dir, `v${version}.mp4`);
     const out = await py("render_scene.py", {
       scene: sc, cast: Object.fromEntries(Object.entries(cast).filter(([n]) => n.toLowerCase() !== NARRATOR).map(([n, c]) => [n, c.look])),
@@ -80,7 +80,7 @@ export async function renderScene(d: DatabaseSync, pid: number, sceneId: string)
     d.prepare("UPDATE scene_renders SET status = 'ok', clip_path = ?, srt_path = ?, duration_s = ?, meta = ? WHERE id = ?")
       .run(rel(clip), rel(join(dir, `v${version}.srt`)), out.duration, JSON.stringify(out), rid);
     // coûts (section 14) : tout est local, donc 0 €, mais on garde la trace de chaque génération
-    d.prepare("INSERT INTO costs (project_id, provider, kind, quantity, estimated_eur, actual_eur, request_id) VALUES (?, 'kokoro (local)', 'voix', ?, 0, 0, ?), (?, 'moteur blocs (local)', 'scène', ?, 0, 0, ?)")
+    d.prepare("INSERT INTO costs (project_id, provider, kind, quantity, estimated_eur, actual_eur, request_id) VALUES (?, 'voix locales (Piper/Kokoro)', 'voix', ?, 0, 0, ?), (?, 'moteur blocs (local)', 'scène', ?, 0, 0, ?)")
       .run(pid, lines.length, `r${rid}`, pid, out.duration, `r${rid}-${Date.now() - t0}ms`);
     // synchronisation : la durée de la scène suit l'audio réel
     const fresh = getStory(d, pid)!;

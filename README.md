@@ -62,6 +62,17 @@ Ou depuis la page d'une production : **Tout produire**, **Régénérer** une sc�
 
 **Écart assumé avec le cahier des charges** : le montage n'utilise pas Remotion mais le moteur Python + FFmpeg. Remotion aurait demandé de réécrire tout le rendu en React et de piloter Chrome image par image, ce qui est plus lent sur un processeur seul. Le moteur actuel rend une vidéo de 75 s en 4 à 5 minutes.
 
+## Production automatique, même sans Claude
+
+1. Mets ta clé Gemini dans un fichier `.env` à la racine : `GEMINI_API_KEY=ta_clé` (Gemini écrit alors les idées et les scénarios selon la ligne éditoriale : règle étrange qui crée une discrimination, critique sociale, humour, accroche et retournement).
+2. Programme la production quotidienne (Windows) :
+   `powershell -ExecutionPolicy Bypass -File scripts\schedule-daily.ps1 -Heure 07:00 -Nombre 2`
+3. Chaque matin, les vidéos terminées attendent dans **Productions** (contrôle qualité inclus). Tu les regardes, puis tu les publies ou les programmes dans TikTok Studio.
+
+À la main : `npm run worker -- daily 2 gemini`. Sans clé Gemini, le générateur hors ligne prend le relais, mais ses histoires sont courtes (≈ 20 s) et le contrôle qualité les refuse.
+
+Voix par défaut : Piper (celles de la Partie 1 publiée). Dans un scénario, `[Nom: valeur]` dans `visual_prompt` affiche un statut au-dessus de la tête d'un personnage.
+
 ## `prototype/`
 
 Le moteur Python qui a produit la première vidéo (`Dans cette ville — Partie 1`) : rendu cairo des personnages en blocs, voix Kokoro (locale, gratuite), sous-titres mot par mot, mixage. Il sera repris dans les modules des phases 3 et 4. Dépendances : `pip install cairocffi kokoro-onnx opencv-python numpy` et les modèles Kokoro v1.0.

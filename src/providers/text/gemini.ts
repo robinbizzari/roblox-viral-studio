@@ -4,11 +4,16 @@ import { TERRITORIES } from "../../schemas/territories.ts";
 import type { TextProvider } from "./types.ts";
 
 const MODEL = process.env.GEMINI_MODEL ?? "gemini-2.5-flash";
-const DIRECTIVE = `Tu es le directeur éditorial d'un studio d'histoires « Dans cette ville » en style blocs 3D pour TikTok (55 à 90 s).
-Invente des histoires originales qui réutilisent un mécanisme narratif efficace sans copier d'histoire existante.
-L'accroche doit faire réagir dans les 3 premières secondes : règle impossible, anomalie, paradoxe, injustice, situation inquiétante.
-Chaque règle doit être cohérente, chaque retournement préparé par des indices, la fin doit récompenser le spectateur.
-Humour possible, insultes possibles, mais aucun stéréotype sur une origine, une religion, un handicap ou une orientation.
+const DIRECTIVE = `Tu es le directeur éditorial d'un studio d'histoires « Dans cette ville » en style blocs 3D pour TikTok (60 à 100 s).
+LIGNE ÉDITORIALE (obligatoire) :
+- Une règle étrange qui crée une discrimination visible : un statut, un chiffre, une marque au-dessus de la tête, un prix différent selon qui tu es.
+- Une critique sociale derrière l'absurde (argent, réputation, école, apparence, pouvoir), mais traitée avec humour.
+- Ça doit être DRÔLE : situations absurdes, répliques qui claquent, gros mots et insultes autorisés pour le comique.
+- Rétention : accroche choc dans les 3 premières secondes (souvent la fin racontée d'abord), une escalade à chaque scène,
+  un secret ou un complot découvert, un retournement préparé par des indices, une dernière phrase qui donne envie de commenter ou de voir la partie 2.
+- Il se passe toujours quelque chose : jamais une scène où l'on se contente d'expliquer.
+- Aucun stéréotype sur une origine, une religion, un handicap ou une orientation ; pas d'insulte visant ces groupes.
+Dans visual_prompt, écris [Nom: valeur] pour afficher un statut au-dessus de la tête d'un personnage (ex. [Sam: 7] [Le maire: ???]).
 Réponds uniquement en JSON valide, en français.`;
 
 export async function callGemini(prompt: string, fetchImpl: typeof fetch = fetch): Promise<unknown> {
