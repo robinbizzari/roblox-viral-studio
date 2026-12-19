@@ -1,0 +1,240 @@
+{
+ "title": "La maison du rire",
+ "hook": "Dans cette ville, plus tu ris fort, plus ta maison est grande. Moi je ris jamais. J'habite dans un carton.",
+ "hooks": [
+  "Dans cette ville, plus tu ris fort, plus ta maison est grande. Moi je ris jamais. J'habite dans un carton.",
+  "Ma mère rit à toutes les pubs pour garder notre maison.",
+  "Le maire rit vingt heures par jour. J'ai découvert qui le chatouille."
+ ],
+ "rule": "un rire-mètre mesure tes rires ; ceux qui rient fort vivent dans des palais, ceux qui rient peu dans des cartons",
+ "protagonist": "Sam, qui ne rit jamais",
+ "problem": "Sam vit dans un carton parce qu'il ne trouve rien drôle",
+ "progression": "cours de rire forcé, découverte des rieurs professionnels, piège au maire",
+ "reveal": "les riches paient des chatouilleurs professionnels cachés sous leurs vêtements",
+ "conclusion": "Sam raconte la pire blague de la ville et fait rire tout le monde pour de vrai",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des scores de rire flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, plus tu ris fort, plus ta maison est grande. Moi je ris jamais. J'habite dans un carton.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des scores de rire flottent au-dessus des têtes [Sam: 0 rire] [Yanis: 320 rires]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère rit de façon forcée devant rien",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Ha ha ha ! Une pub pour du liquide vaisselle ! Ha ha ! Je vais vomir de bonheur !"
+    }
+   ],
+   "narration": "Ma mère rit à toutes les pubs pour garder notre cuisine.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère rit de façon forcée devant rien [Sam: 0 rire] [Maman: 900 rires]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Yanis",
+    "Sam"
+   ],
+   "action": "Yanis raconte une blague, Sam ne rit pas",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "C'est un mec qui rentre dans un café. Plouf. Frère, rigole, sinon tu vas dormir dehors !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Yanis raconte une blague, Sam ne rit pas [Sam: 0 rire] [Yanis: 320 rires]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire rit sans arrêt sur son balcon",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Ha ha ha ! Ha ha ha !"
+    }
+   ],
+   "narration": "Le maire, lui, rit vingt heures par jour. Il vit dans un château. Même quand il est seul, il rit.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire rit sans arrêt sur son balcon [Le maire: 1 M rires]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis se cachent sous la fenêtre du maire",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ça m'a paru louche. Personne ne rit vingt heures par jour. Même pas Yanis.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam et Yanis se cachent sous la fenêtre du maire [Sam: 0 rire] [Yanis: 320 rires]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Le maire",
+    "Monsieur Ferreira"
+   ],
+   "action": "un homme sort de sous le pull du maire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Ferreira",
+     "line": "Monsieur le maire, ça fait dix-huit heures que je chatouille. J'ai des crampes."
+    }
+   ],
+   "narration": "Et là, sous son pull, quelqu'un est sorti. Un chatouilleur professionnel.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, un homme sort de sous le pull du maire [Le maire: 1 M rires]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire s'énerve, sans rire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Continue, crétin ! Si j'arrête de rire, je perds le château !"
+    }
+   ],
+   "narration": "",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, le maire s'énerve, sans rire [Le maire: 1 M rires]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire",
+    "Sam"
+   ],
+   "action": "fête de la ville, Sam monte sur scène",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "À la fête de la ville, j'ai pris le micro. J'avais préparé une blague.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, fête de la ville, Sam monte sur scène [Sam: 0 rire] [Le maire: 1 M rires]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "Sam soulève le pull du maire devant tout le monde",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Qu'est-ce qui rit tout le temps mais qui trouve rien drôle ? Le maire !"
+    }
+   ],
+   "narration": "",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam soulève le pull du maire devant tout le monde [Le maire: 1 M rires]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "toute la ville éclate de rire, le compteur de Sam explose",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Toute la ville a ri. Pour de vrai. Et pour la première fois, moi aussi.",
+   "emotion": "joie",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, toute la ville éclate de rire, le compteur de Sam explose [Sam: 5 000 rires] [Yanis: 900 rires] [Le maire: 0 rire]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire dans un carton",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le maire habite dans mon carton maintenant. Il ne rit plus du tout. Moi, ça me fait marrer.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, le maire dans un carton [Le maire: 0 rire]"
+  }
+ ]
+}

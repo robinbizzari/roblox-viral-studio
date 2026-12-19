@@ -1,0 +1,247 @@
+{
+ "title": "Le prix au-dessus de la tête",
+ "hook": "Dans cette ville, ton prix est affiché au-dessus de ta tête. Moi, je vaux douze euros.",
+ "hooks": [
+  "Dans cette ville, ton prix est affiché au-dessus de ta tête. Moi, je vaux douze euros.",
+  "Ma mère a essayé de me revendre sur Leboncoin. Personne n'a voulu.",
+  "Le maire vaut un milliard. J'ai découvert pourquoi."
+ ],
+ "rule": "ton prix en euros flotte au-dessus de ta tête, et tout le monde te traite selon ce prix",
+ "protagonist": "Sam, qui vaut 12 euros",
+ "problem": "à 12 euros, Sam est servi en dernier partout et sa mère le revend presque",
+ "progression": "humiliations, enquête sur la machine des prix, découverte du truc du maire",
+ "reveal": "le maire fixe les prix : ceux qui le critiquent perdent un zéro",
+ "conclusion": "Sam insulte le maire en direct à la télé et tous les prix explosent",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "deux garçons marchent, des prix flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton prix est affiché au-dessus de ta tête. Moi, je vaux douze euros.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, deux garçons marchent, des prix flottent au-dessus des têtes [Sam: 12 €] [Yanis: 40 €]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère regarde le prix de son fils, déçue",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Douze balles. J'ai payé plus cher pour le micro-ondes, petit con."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère regarde le prix de son fils, déçue [Sam: 12 €] [Maman: 300 €]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "le boulanger sert les clients selon leur prix",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Toi, à douze euros, t'as droit aux miettes. Dégage."
+    }
+   ],
+   "narration": "À la boulangerie, on sert les plus chers d'abord.",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, le boulanger sert les clients selon leur prix [Sam: 12 €] [Le boulanger: 900 €]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "la prof donne la parole selon les prix",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Sam, à douze euros, ta réponse ne vaut rien. Même si elle est juste."
+    }
+   ],
+   "narration": "À l'école, c'est pareil. Plus tu vaux cher, plus t'as raison.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, la prof donne la parole selon les prix [Sam: 12 €] [La prof: 2 000 €]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire passe, un prix énorme au-dessus de la tête",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et puis il y a le maire. Un milliard d'euros. Personne ne sait pourquoi.",
+   "emotion": "suspense",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire passe, un prix énorme au-dessus de la tête [Le maire: 1 Md €]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis espionnent derrière la mairie",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, si on se fait choper, on vaudra zéro."
+    }
+   ],
+   "narration": "Alors avec Yanis, on l'a suivi. Une nuit.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam et Yanis espionnent derrière la mairie [Sam: 12 €] [Yanis: 40 €]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire tourne une manivelle sur une machine",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Celui-là m'a traité de gros nul. Moins un zéro."
+    }
+   ],
+   "narration": "Dans son bureau, il y avait une machine. Et une liste de noms.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le maire tourne une manivelle sur une machine [Le maire: 1 Md €]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "Sam découvre son nom sur la liste",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Mon nom était sur la liste. Parce qu'en CP, j'avais dit que sa moustache ressemblait à une chenille.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam découvre son nom sur la liste [Sam: 12 €] [Le maire: 1 Md €]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam filme un message",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Le maire, c'est un escroc. Et sa moustache, c'est toujours une chenille."
+    }
+   ],
+   "narration": "Le lendemain, j'ai fait un live devant toute la ville.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam filme un message [Sam: 12 €]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Le maire"
+   ],
+   "action": "tous les prix changent d'un coup",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Non ! Remettez mes zéros, bande de bâtards !"
+    }
+   ],
+   "narration": "Et là, tous les prix ont explosé. Le maire est tombé à zéro euro.",
+   "emotion": "joie",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, tous les prix changent d'un coup [Sam: 1 Md €] [Le maire: 0 €]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam regarde au-dessus de sa tête",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Moi, je vaux un milliard maintenant. Le problème ? Ma mère veut me revendre.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam regarde au-dessus de sa tête [Sam: 1 Md €]"
+  }
+ ]
+}

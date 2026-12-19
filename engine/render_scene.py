@@ -175,7 +175,7 @@ def main(job_path):
             if w_:
                 k = back((tt - w_[0]) / 0.16); scs = 1.25 - 0.25 * k
                 col = (1, 1, 1) if cur["who"].lower() in NARR else hx("ffe14d")
-                c.save(); c.translate(W / 2 - 40, 820); c.scale(scs, scs)
+                c.save(); c.translate(W / 2 - 40, 1400); c.scale(scs, scs)  # sous les visages, au-dessus des boutons TikTok
                 c.select_font_face("Poppins Black"); size = 100; c.set_font_size(size)
                 while c.text_extents(w_[1])[4] > 820: size -= 6; c.set_font_size(size)
                 max_sub_w = max(max_sub_w, c.text_extents(w_[1])[4] * 1.0)

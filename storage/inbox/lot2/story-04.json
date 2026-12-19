@@ -1,0 +1,233 @@
+{
+ "title": "La pointure des riches",
+ "hook": "Dans cette ville, plus tes pieds sont grands, plus t'es riche. Moi je fais du trente-six.",
+ "hooks": [
+  "Dans cette ville, plus tes pieds sont grands, plus t'es riche. Moi je fais du trente-six.",
+  "Les petits pieds marchent dans le caniveau. C'est la loi.",
+  "Le maire fait du cinquante-deux. Enfin, c'est ce qu'il dit."
+ ],
+ "rule": "plus tes pieds sont grands, plus tu es riche ; les petits pieds sont interdits de trottoir",
+ "protagonist": "Sam, qui fait du 36",
+ "problem": "avec son 36, Sam doit marcher dans le caniveau",
+ "progression": "humiliations, tentative de triche avec des palmes, découverte du secret du maire",
+ "reveal": "le maire, pointure 52 officielle, porte des chaussures de clown sur des pieds minuscules",
+ "conclusion": "les chaussures du maire s'envolent à la piscine devant toute la ville",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "les gens aux grands pieds marchent fièrement",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, plus tes pieds sont grands, plus t'es riche. Moi je fais du trente-six.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, les gens aux grands pieds marchent fièrement [Sam: 36] [Yanis: 44]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le policier",
+    "Sam"
+   ],
+   "action": "un policier pousse Sam hors du trottoir",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le policier",
+     "line": "Trente-six ? Caniveau. Et plus vite que ça, pied de bébé."
+    }
+   ],
+   "narration": "Les petits pieds marchent dans le caniveau. C'est la loi.",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, un policier pousse Sam hors du trottoir [Sam: 36] [Le policier: 47]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "la prof mesure les pieds",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Pour l'interro, les pointures de moins de quarante ont deux points en moins. Désolée, c'est la vie."
+    }
+   ],
+   "narration": "",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, la prof mesure les pieds [Sam: 36] [La prof: 41]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère étire les pieds de Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Pousse, Sam ! Je veux pas d'un fils caniveau !"
+    }
+   ],
+   "narration": "Ma mère m'étire les pieds tous les soirs. Avec un rouleau à pâtisserie.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère étire les pieds de Sam [Sam: 36]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam enfile des palmes en douce",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Gros, avec ça tu fais du soixante. T'es milliardaire."
+    }
+   ],
+   "narration": "Alors j'ai volé des palmes à la piscine.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, Sam enfile des palmes en douce [Sam: 60] [Yanis: 44]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Le policier"
+   ],
+   "action": "le policier salue Sam en palmes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ça a marché. Le policier m'a salué. On m'a donné une voiture.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le policier salue Sam en palmes [Sam: 60] [Le policier: 47]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire marche avec d'énormes chaussures",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et puis j'ai remarqué un truc. Le maire, pointure cinquante-deux, marchait exactement comme moi.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire marche avec d'énormes chaussures [Le maire: 52]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Le maire",
+    "Sam"
+   ],
+   "action": "Sam pousse le maire dans l'eau",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le jour de l'inauguration de la piscine, je l'ai poussé.",
+   "emotion": "tension",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, Sam pousse le maire dans l'eau [Le maire: 52]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "les chaussures géantes flottent, révélant de minuscules pieds",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Regardez pas mes pieds, bande de connards !"
+    }
+   ],
+   "narration": "Ses chaussures ont flotté. Et dedans, il y avait des pieds… en trente-et-un.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, les chaussures géantes flottent, révélant de minuscules pieds [Le maire: 31]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Le policier"
+   ],
+   "action": "le maire marche dans le caniveau",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Depuis, le maire marche dans le caniveau. Et la loi a changé.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, le maire marche dans le caniveau [Le maire: 31] [Sam: 36]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam regarde une nouvelle affiche",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Maintenant, ce sont les oreilles qui comptent. Et moi, j'ai des toutes petites oreilles.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam regarde une nouvelle affiche [Sam: 36]"
+  }
+ ]
+}

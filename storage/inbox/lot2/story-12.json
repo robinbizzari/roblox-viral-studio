@@ -1,0 +1,236 @@
+{
+ "title": "Les minutes volées",
+ "hook": "Dans cette ville, chaque minute de retard est retirée de ta vie. Et elle va au proviseur. Il a trois cents ans.",
+ "hooks": [
+  "Dans cette ville, chaque minute de retard est retirée de ta vie. Et elle va au proviseur. Il a trois cents ans.",
+  "J'ai perdu trois ans de ma vie à cause du bus.",
+  "Toutes les horloges de la ville avancent de dix minutes. Ce n'est pas un bug."
+ ],
+ "rule": "ton capital de vie restant s'affiche au-dessus de ta tête ; chaque minute de retard à l'école est transférée au proviseur",
+ "protagonist": "Sam, toujours en retard",
+ "problem": "Sam a perdu trois ans de vie en retards et il lui reste peu de temps",
+ "progression": "retards, enquête sur l'âge réel du proviseur, découverte des horloges truquées",
+ "reveal": "le proviseur avance toutes les horloges de la ville de dix minutes pour voler du temps à tout le monde ; il a 300 ans",
+ "conclusion": "Sam remet les horloges à l'heure et le temps volé revient à chacun",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des compteurs de vie flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, chaque minute de retard est retirée de ta vie. Et elle va au proviseur.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des compteurs de vie flottent au-dessus des têtes [Sam: 58 ans] [Yanis: 71 ans]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Le proviseur",
+    "Sam"
+   ],
+   "action": "le proviseur attend Sam devant la porte",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le proviseur",
+     "line": "Sept minutes de retard, Sam. Merci pour ces sept minutes. Elles sont délicieuses."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir, le proviseur attend Sam devant la porte [Sam: 57 ans] [Le proviseur: 300 ans]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère pousse Sam dehors",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Cours, Sam ! Chaque minute, c'est un anniversaire en moins, espèce d'escargot !"
+    }
+   ],
+   "narration": "J'ai perdu trois ans de ma vie à cause du bus.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère pousse Sam dehors [Sam: 57 ans] [Maman: 49 ans]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le proviseur"
+   ],
+   "action": "le proviseur fait du skate, très jeune d'allure",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Le proviseur a trois cents ans. Mais il fait du skate. Il a la peau d'un bébé.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le proviseur fait du skate, très jeune d'allure [Le proviseur: 300 ans]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam regarde deux horloges, l'une avance",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Un jour, j'ai remarqué un truc. Ma montre disait huit heures moins cinq. L'horloge de la ville, huit heures cinq.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Sam regarde deux horloges, l'une avance [Sam: 56 ans] [Yanis: 71 ans]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis escaladent la tour de l'horloge",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Si on tombe, frère, on perd pas des minutes. On perd tout."
+    }
+   ],
+   "narration": "",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam et Yanis escaladent la tour de l'horloge [Sam: 56 ans] [Yanis: 71 ans]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le proviseur"
+   ],
+   "action": "le proviseur tourne les aiguilles d'une grande horloge",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le proviseur",
+     "line": "Dix minutes de plus pour tout le monde. Bande de moutons."
+    }
+   ],
+   "narration": "En haut de la tour, il y avait le proviseur. Il avançait toutes les horloges de la ville. Chaque nuit.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le proviseur tourne les aiguilles d'une grande horloge [Le proviseur: 300 ans]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le proviseur"
+   ],
+   "action": "Sam attrape les aiguilles",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Personne n'était vraiment en retard. Il volait le temps de toute la ville.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam attrape les aiguilles [Sam: 56 ans] [Le proviseur: 300 ans]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le proviseur"
+   ],
+   "action": "Sam remet les aiguilles en arrière",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le proviseur",
+     "line": "Arrête ! Rends-moi mes siècles, petit merdeux !"
+    }
+   ],
+   "narration": "Alors j'ai remis les aiguilles à l'heure. Et j'ai tourné encore. Et encore.",
+   "emotion": "tension",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "flash blanc",
+   "visual_prompt": "bureau, Sam remet les aiguilles en arrière [Le proviseur: 15 ans]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "les compteurs de vie remontent pour tout le monde",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Tout le temps volé est revenu. Ma mère a rajeuni de dix ans. Elle est insupportable.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, les compteurs de vie remontent pour tout le monde [Sam: 80 ans] [Maman: 39 ans] [Yanis: 90 ans]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "Le proviseur",
+    "Sam"
+   ],
+   "action": "le proviseur, devenu ado, est assis au fond de la classe",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le proviseur, lui, a quinze ans maintenant. Il est dans ma classe. Il arrive toujours en retard.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "salle de classe, le proviseur, devenu ado, est assis au fond de la classe [Le proviseur: 15 ans]"
+  }
+ ]
+}

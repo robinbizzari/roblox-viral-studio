@@ -1,0 +1,240 @@
+{
+ "title": "La voix de patron",
+ "hook": "Dans cette ville, plus ta voix est grave, plus tu gagnes d'argent. Et moi, je suis en pleine mue.",
+ "hooks": [
+  "Dans cette ville, plus ta voix est grave, plus tu gagnes d'argent. Et moi, je suis en pleine mue.",
+  "J'ai dit bonjour à mon boss. J'ai été rétrogradé.",
+  "Le patron de la ville a la voix la plus grave du monde. Elle n'est pas à lui."
+ ],
+ "rule": "voix grave, tu es patron ; voix aiguë, tu restes stagiaire à vie",
+ "protagonist": "Sam, en pleine mue, voix qui déraille",
+ "problem": "la voix de Sam déraille et il passe stagiaire de son propre petit frère",
+ "progression": "voix qui déraille, tentatives absurdes pour grossir la voix, découverte de l'imposture du PDG",
+ "reveal": "le PDG à la voix la plus grave de la ville utilise un micro déformant caché ; sa vraie voix est très aiguë",
+ "conclusion": "le micro tombe en panne pendant son discours ; la loi est supprimée",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des niveaux de voix flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, plus ta voix est grave, plus tu gagnes d'argent. Et moi, je suis en pleine mue.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des niveaux de voix flottent au-dessus des têtes [Sam: aigu] [Yanis: grave]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le chef",
+    "Sam"
+   ],
+   "action": "Sam dit bonjour, sa voix déraille",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le chef",
+     "line": "Stagiaire. À vie. Et va me chercher un café, petit canari."
+    }
+   ],
+   "narration": "J'ai dit bonjour à mon chef. Ma voix a fait un bruit de dauphin.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam dit bonjour, sa voix déraille [Sam: aigu] [Le chef: grave]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère tend un bol de gravier",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Mange ce gravier. Ça va te faire une voix de patron. Ton père en mangeait."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère tend un bol de gravier [Sam: aigu] [Maman: moyen]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "chambre",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam crie dans un seau pour grossir sa voix",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, t'as maintenant la voix d'un dauphin enrhumé."
+    }
+   ],
+   "narration": "J'ai tout essayé. Crier dans un seau. Parler la tête en bas. Boire du lait périmé.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre, Sam crie dans un seau pour grossir sa voix [Sam: aigu] [Yanis: grave]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le PDG"
+   ],
+   "action": "le PDG parle d'une voix énorme, la ville tremble",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le PDG",
+     "line": "Travaillez plus. C'est un ordre."
+    }
+   ],
+   "narration": "Le PDG de la ville a la voix la plus grave du monde. Quand il parle, les vitres tremblent.",
+   "emotion": "suspense",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le PDG parle d'une voix énorme, la ville tremble [Le PDG: ultra grave]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le PDG"
+   ],
+   "action": "Sam apporte un café au PDG et voit un fil",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "En lui apportant son café, j'ai vu un fil. Qui sortait de son col.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam apporte un café au PDG et voit un fil [Sam: aigu] [Le PDG: ultra grave]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le PDG"
+   ],
+   "action": "le PDG parle seul au téléphone, voix aiguë",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le PDG",
+     "line": "Oui maman, je mange bien. Oui, je mets mon écharpe."
+    }
+   ],
+   "narration": "",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le PDG parle seul au téléphone, voix aiguë [Le PDG: très aigu]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis préparent un plan",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Sa vraie voix, c'était un sifflet. Il utilisait un micro déformant caché. Alors on a changé les piles.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam et Yanis préparent un plan [Sam: aigu] [Yanis: grave]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le PDG"
+   ],
+   "action": "discours du PDG, le micro s'éteint",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le PDG",
+     "line": "Mes chers employés… Oh non. Non non non. Me regardez pas, bande d'enfoirés !"
+    }
+   ],
+   "narration": "Le jour du grand discours, devant toute la ville, ses piles sont mortes.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, discours du PDG, le micro s'éteint [Le PDG: très aigu]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Le chef"
+   ],
+   "action": "la foule rit, les compteurs disparaissent",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Toute la ville a éclaté de rire. Le soir même, la loi des voix a été supprimée.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, la foule rit, les compteurs disparaissent [Sam: aigu] [Le chef: grave]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le PDG",
+    "Sam"
+   ],
+   "action": "le PDG apporte un café à Sam",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Maintenant, c'est le PDG qui m'apporte mon café. Et moi, ma voix a enfin mué. Je parle comme un dauphin. Mais un dauphin patron.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "bureau, le PDG apporte un café à Sam [Sam: grave] [Le PDG: aigu]"
+  }
+ ]
+}

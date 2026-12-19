@@ -1,0 +1,241 @@
+{
+ "title": "La taxe solitude",
+ "hook": "Dans cette ville, si t'as moins de trois amis, tu paies la taxe solitude. Moi j'en ai un. Et il déménage.",
+ "hooks": [
+  "Dans cette ville, si t'as moins de trois amis, tu paies la taxe solitude. Moi j'en ai un. Et il déménage.",
+  "J'ai essayé de devenir ami avec un pigeon. Il m'a bloqué.",
+  "Le maire a deux mille amis. Ils sont tous payés à l'heure."
+ ],
+ "rule": "moins de trois amis officiels, tu paies la taxe solitude : la moitié de ton argent",
+ "protagonist": "Sam, un seul ami officiel",
+ "problem": "Yanis déménage et Sam va tomber à zéro ami",
+ "progression": "recherche désespérée d'amis, faux amis loués, découverte que le maire vend des amitiés",
+ "reveal": "les amis officiels du maire sont des acteurs loués à l'heure",
+ "conclusion": "Sam et les acteurs deviennent de vrais amis, le maire se retrouve seul",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des compteurs d'amis flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, si t'as moins de trois amis, tu paies la taxe solitude. Moi j'en ai un. Et il déménage.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des compteurs d'amis flottent au-dessus des têtes [Sam: 1 ami] [Yanis: 3 amis]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Yanis",
+    "Sam"
+   ],
+   "action": "Yanis porte des cartons",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, je pars vendredi. Trouve-toi des potes, sinon ils vont te ruiner."
+    }
+   ],
+   "narration": "",
+   "emotion": "tristesse",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Yanis porte des cartons [Sam: 1 ami] [Yanis: 3 amis]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Kevin"
+   ],
+   "action": "Sam propose son amitié, Kevin refuse",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Kevin",
+     "line": "T'as qu'un ami ? Non merci. La solitude, c'est contagieux, gros."
+    }
+   ],
+   "narration": "Alors j'ai cherché des amis. Au lycée, personne ne voulait.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam propose son amitié, Kevin refuse [Sam: 1 ami] [Kevin: 40 amis]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam parle à un pigeon imaginaire",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "J'ai même essayé avec un pigeon. Il m'a bloqué.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Sam parle à un pigeon imaginaire [Sam: 1 ami]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire entouré d'une foule souriante",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "L'amitié, ça se mérite."
+    }
+   ],
+   "narration": "Le maire, lui, a deux mille amis. Ils le suivent partout. Ils applaudissent quand il éternue.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire entouré d'une foule souriante [Le maire: 2 000 amis]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Monsieur Ferreira",
+    "Le maire"
+   ],
+   "action": "le maire paie un ami à la fin de la journée",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Quinze euros de l'heure, comme d'habitude. Et souris plus demain, abruti."
+    }
+   ],
+   "narration": "Mais un soir, j'ai vu le maire tendre une enveloppe à un de ses amis.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, le maire paie un ami à la fin de la journée [Le maire: 2 000 amis]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Monsieur Ferreira",
+    "Sam"
+   ],
+   "action": "l'acteur se confie à Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Ferreira",
+     "line": "On est tous payés. Et le pire ? Nous aussi, on a zéro vrai ami."
+    }
+   ],
+   "narration": "",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, l'acteur se confie à Sam [Monsieur Ferreira: 0 ami] [Sam: 1 ami]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Monsieur Ferreira",
+    "Yanis"
+   ],
+   "action": "Sam organise un goûter avec les acteurs",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Alors j'ai organisé un goûter. Pour tous les amis payés du maire. Gratuit.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam organise un goûter avec les acteurs [Sam: 1 ami]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Monsieur Ferreira",
+    "Yanis"
+   ],
+   "action": "le compteur de Sam explose",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ils sont tous venus. Et pour la première fois, personne n'était payé.",
+   "emotion": "joie",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le compteur de Sam explose [Sam: 2 000 amis] [Yanis: 3 amis]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire seul, compteur à zéro, reçoit une facture",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Taxe solitude ? Moi ? Revenez, je double vos salaires, bande de traîtres !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, le maire seul, compteur à zéro, reçoit une facture [Le maire: 0 ami]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Yanis",
+    "Sam"
+   ],
+   "action": "Yanis revient avec ses cartons",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et Yanis ? Il a annulé son déménagement. Il avait peur de payer la taxe sans moi.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Yanis revient avec ses cartons [Sam: 2 001 amis] [Yanis: 2 001 amis]"
+  }
+ ]
+}

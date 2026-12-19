@@ -1,0 +1,233 @@
+{
+ "title": "Le niveau 1",
+ "hook": "Dans cette ville, ton niveau au jeu vidéo décide de ton métier. Je suis niveau un. Je nettoie les toilettes.",
+ "hooks": [
+  "Dans cette ville, ton niveau au jeu vidéo décide de ton métier. Je suis niveau un. Je nettoie les toilettes.",
+  "Le maire est niveau quatre-vingt-dix-neuf. Il joue avec les pieds.",
+  "J'ai battu le maire. Il a démissionné en pleurant."
+ ],
+ "rule": "niveau 1, tu nettoies les toilettes publiques ; niveau 99, tu deviens maire",
+ "protagonist": "Sam, niveau 1 officiel mais champion secret",
+ "problem": "Sam nettoie les toilettes alors qu'il joue mieux que tout le monde",
+ "progression": "humiliations, tournoi officiel, découverte de la triche du maire",
+ "reveal": "le maire niveau 99 utilise un code de triche et n'a jamais gagné une partie honnête",
+ "conclusion": "Sam bat le maire en direct quand sa triche est coupée",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des niveaux de jeu flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton niveau au jeu vidéo décide de ton métier. Je suis niveau un. Je nettoie les toilettes.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des niveaux de jeu flottent au-dessus des têtes [Sam: niv. 1] [Yanis: niv. 30]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Sam",
+    "Kevin"
+   ],
+   "action": "Kevin salit exprès pendant que Sam nettoie",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Kevin",
+     "line": "Oups. Nettoie, niveau un. C'est ton destin, gros nul."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir, Kevin salit exprès pendant que Sam nettoie [Sam: niv. 1] [Kevin: niv. 60]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam joue la nuit, il est très fort",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ce que personne ne sait, c'est que je joue la nuit. Et je suis le meilleur de la ville. Mais mon compte officiel a été bloqué à la naissance.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Sam joue la nuit, il est très fort [Sam: niv. 1]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire salue, niveau 99",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Le talent, ça ne s'apprend pas."
+    }
+   ],
+   "narration": "Le maire est niveau quatre-vingt-dix-neuf. Il ne perd jamais. Il paraît qu'il joue avec les pieds.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire salue, niveau 99 [Le maire: niv. 99]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "affiche du grand tournoi",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, c'est ta chance. Si tu perds, tu nettoies les toilettes du maire. À vie."
+    }
+   ],
+   "narration": "Un jour, grand tournoi : celui qui bat le maire prend sa place.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, affiche du grand tournoi [Sam: niv. 1] [Yanis: niv. 30]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "la finale commence, Sam perd bizarrement",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "En finale, contre le maire, je perdais. Mes coups ne marchaient pas. Comme si le jeu était contre moi.",
+   "emotion": "panique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, la finale commence, Sam perd bizarrement [Sam: niv. 1] [Le maire: niv. 99]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Yanis"
+   ],
+   "action": "Yanis trouve une clé USB derrière l'écran",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Yanis a regardé derrière l'écran. Il y avait une clé USB. Marquée : code triche maire.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Yanis trouve une clé USB derrière l'écran [Yanis: niv. 30]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Yanis",
+    "Le maire"
+   ],
+   "action": "Yanis retire la clé, le maire panique",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Remets ça, sale gamin ! C'est… c'est ma clé porte-bonheur !"
+    }
+   ],
+   "narration": "",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Yanis retire la clé, le maire panique [Le maire: niv. 99]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "Sam gagne en dix secondes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Sans la triche, le maire jouait comme ma grand-mère. J'ai gagné en dix secondes.",
+   "emotion": "joie",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam gagne en dix secondes [Sam: niv. 99] [Le maire: niv. 1]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire nettoie les toilettes avec une serpillière",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Qui a fait ça dans les toilettes ? C'est inhumain ! Bande de porcs !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir, le maire nettoie les toilettes avec une serpillière [Le maire: niv. 1]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam dans le bureau du maire, Yanis à côté",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Moi, je suis maire maintenant. Premier décret : les toilettes, c'est chacun son tour. Même moi.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "bureau, Sam dans le bureau du maire, Yanis à côté [Sam: niv. 99] [Yanis: niv. 30]"
+  }
+ ]
+}

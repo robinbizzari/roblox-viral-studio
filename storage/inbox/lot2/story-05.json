@@ -1,0 +1,240 @@
+{
+ "title": "Le permis de parler",
+ "hook": "Dans cette ville, si t'es pas assez poli, on te coupe la voix. Moi, il me reste quatre points.",
+ "hooks": [
+  "Dans cette ville, si t'es pas assez poli, on te coupe la voix. Moi, il me reste quatre points.",
+  "J'ai dit un gros mot. Depuis, je parle plus.",
+  "Le maire a cent points de politesse. J'ai entendu ce qu'il disait en privé."
+ ],
+ "rule": "sous 50 points de politesse, ta voix est coupée par la mairie",
+ "protagonist": "Sam, 4 points de politesse",
+ "problem": "Sam n'a plus le droit de parler à cause de ses insultes",
+ "progression": "Sam devient muet, découvre que les riches achètent leurs points, révèle l'hypocrisie du maire",
+ "reveal": "le maire insulte tout le monde en privé mais achète ses points de politesse",
+ "conclusion": "Sam diffuse les insultes du maire sur les haut-parleurs de la ville",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des scores de politesse flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, si t'es pas assez poli, on te coupe la voix. Moi, il me reste quatre points.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des scores de politesse flottent au-dessus des têtes [Sam: 4] [Yanis: 61]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam se cogne le pied et crie",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Putain de poteau de merde !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam se cogne le pied et crie [Sam: 0] [Yanis: 61]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam ouvre la bouche, aucun son ne sort",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, au moins maintenant t'es reposant."
+    }
+   ],
+   "narration": "Zéro point. Voix coupée. Officiellement muet.",
+   "emotion": "tristesse",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam ouvre la bouche, aucun son ne sort [Sam: 0] [Yanis: 61]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "Sam mime une baguette",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Une baguette ? Un canard ? Un hélicoptère ? Articule, gros."
+    }
+   ],
+   "narration": "Pour acheter du pain, je dois mimer. Le boulanger adore.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, Sam mime une baguette [Sam: 0] [Le boulanger: 72]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire sourit avec un score parfait",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et puis il y a le maire. Cent points. Le plus poli de la ville. Il dit merci même aux pigeons.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire sourit avec un score parfait [Le maire: 100]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire",
+    "Le boulanger"
+   ],
+   "action": "le maire tend des billets",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Mets-m'en cinquante. Et tu fermes ta gueule, sac à merde."
+    }
+   ],
+   "narration": "Un soir, je l'ai vu acheter des points. Mille euros le point.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le maire tend des billets [Le maire: 100] [Le boulanger: 72]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "Sam enregistre avec un téléphone caché",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Je pouvais pas parler. Mais je pouvais enregistrer.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam enregistre avec un téléphone caché [Sam: 0] [Le maire: 100]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire fait un discours sur la politesse",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "La politesse, c'est la base d'une ville propre."
+    }
+   ],
+   "narration": "Le lendemain, discours du maire sur la politesse. Toute la ville était là.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le maire fait un discours sur la politesse [Le maire: 100]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire",
+    "Sam",
+    "Yanis"
+   ],
+   "action": "les haut-parleurs diffusent l'enregistrement",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Et tu fermes ta gueule, sac à merde."
+    }
+   ],
+   "narration": "Alors j'ai branché mon téléphone sur les haut-parleurs.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, les haut-parleurs diffusent l'enregistrement [Le maire: 0]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire ouvre la bouche sans son",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Zéro point. Le maire est devenu muet devant toute la ville.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le maire ouvre la bouche sans son [Le maire: 0] [Sam: 0]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis rient",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le problème, c'est que moi aussi je suis toujours muet. Donc j'ai pas pu me moquer de lui.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et Yanis rient [Sam: 0] [Yanis: 61]"
+  }
+ ]
+}

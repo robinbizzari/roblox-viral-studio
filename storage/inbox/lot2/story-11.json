@@ -1,0 +1,233 @@
+{
+ "title": "L'âge mental",
+ "hook": "Dans cette ville, c'est ton âge mental qui compte. J'ai quinze ans. Âge mental : quarante-deux. Je paie des impôts.",
+ "hooks": [
+  "Dans cette ville, c'est ton âge mental qui compte. J'ai quinze ans. Âge mental : quarante-deux. Je paie des impôts.",
+  "Mon prof de maths est retourné en maternelle. Il fait des colliers de nouilles.",
+  "Le maire a un âge mental de quatre ans. Personne n'a encore remarqué."
+ ],
+ "rule": "ton âge mental, pas ton âge réel, décide si tu vas à l'école, si tu conduis ou si tu diriges",
+ "protagonist": "Sam, 15 ans, âge mental 42 ans",
+ "problem": "Sam doit payer des impôts et diriger une entreprise pendant que son prof retourne en maternelle",
+ "progression": "Sam devient adulte forcé, le prof âge mental 6 ans, découverte de l'âge mental du maire",
+ "reveal": "le maire a un âge mental de 4 ans et gouverne avec un doudou caché",
+ "conclusion": "la ville élit Jade, 7 ans, âge mental 60 ans",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des âges mentaux flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, c'est ton âge mental qui compte. J'ai quinze ans. Âge mental : quarante-deux. Je paie des impôts.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des âges mentaux flottent au-dessus des têtes [Sam: 42 ans] [Yanis: 9 ans]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère tend une facture à Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "T'as quarante-deux ans dans ta tête. Donc tu paies le loyer, papy."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère tend une facture à Sam [Sam: 42 ans] [Maman: 17 ans]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "Le prof",
+    "Yanis"
+   ],
+   "action": "le prof de maths joue avec de la pâte à modeler",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le prof",
+     "line": "Regardez, j'ai fait un serpent ! Et vous, vous êtes tous des crottes de nez !"
+    }
+   ],
+   "narration": "Mon prof de maths, lui, a un âge mental de six ans. Il est retourné en maternelle.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, le prof de maths joue avec de la pâte à modeler [Le prof: 6 ans] [Yanis: 9 ans]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam en costume dans un bureau",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Moi, on m'a nommé directeur d'une usine de yaourts. J'ai quinze ans. Je sais pas faire un yaourt.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam en costume dans un bureau [Sam: 42 ans]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire fait un discours, âge mental caché par son chapeau",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et puis il y a le maire. Son âge mental est caché par son grand chapeau. Il dit que c'est la tradition.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire fait un discours, âge mental caché par son chapeau [Le maire: ???]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire",
+    "Sam"
+   ],
+   "action": "réunion importante, le maire boude",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Non. Je signe pas. Je veux un bonbon. Et t'es pas mon copain."
+    }
+   ],
+   "narration": "Un jour, en réunion avec lui pour mon usine, il a refusé de signer.",
+   "emotion": "choc",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, réunion importante, le maire boude [Le maire: ???] [Sam: 42 ans]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "un doudou tombe de la veste du maire",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et un doudou est tombé de sa veste. Un lapin. Avec écrit Monsieur Câlin.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, un doudou tombe de la veste du maire [Le maire: ???]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire",
+    "Sam"
+   ],
+   "action": "Sam soulève le chapeau du maire devant tout le monde",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le lendemain, à la fête de la ville, j'ai soulevé son chapeau.",
+   "emotion": "tension",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam soulève le chapeau du maire devant tout le monde [Le maire: 4 ans]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire",
+    "Yanis"
+   ],
+   "action": "le maire pleure, âge mental 4 ans",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Rendez-moi mon chapeau ! Vous êtes tous méchants ! Je dirai tout à ma maman !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le maire pleure, âge mental 4 ans [Le maire: 4 ans] [Yanis: 9 ans]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Jade",
+    "Sam"
+   ],
+   "action": "Jade, 7 ans, avec un âge mental de 60 ans, reçoit l'écharpe de maire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Jade",
+     "line": "Première mesure : les impôts, c'est pour les vieux dans leur tête. Sam, tu paies double."
+    }
+   ],
+   "narration": "Nouvelle élection. La gagnante : Jade. Sept ans. Âge mental : soixante ans.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, Jade, 7 ans, avec un âge mental de 60 ans, reçoit l'écharpe de maire [Jade: 60 ans] [Sam: 42 ans]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam soupire",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ma propre sœur. Je déteste cette ville.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam soupire [Sam: 43 ans]"
+  }
+ ]
+}

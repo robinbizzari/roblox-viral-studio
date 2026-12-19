@@ -1,0 +1,242 @@
+{
+ "title": "Le bus des beaux",
+ "hook": "Dans cette ville, si t'es beau, tout est gratuit. Moi, on m'a noté deux sur dix. Le bus me coûte un rein.",
+ "hooks": [
+  "Dans cette ville, si t'es beau, tout est gratuit. Moi, on m'a noté deux sur dix. Le bus me coûte un rein.",
+  "Ma mère m'a dit que j'avais une beauté intérieure. La machine ne scanne pas l'intérieur.",
+  "Le plus beau de la ville a dix sur dix. Il cache un truc dans ses lunettes."
+ ],
+ "rule": "au-dessus de 8 sur 10 en beauté, tout est gratuit ; en dessous de 3, tout coûte le triple",
+ "protagonist": "Sam, noté 2 sur 10",
+ "problem": "Sam paie le bus trois fois plus cher que les beaux",
+ "progression": "galères, tentative de se faire beau, enquête sur la star de la ville",
+ "reveal": "le plus beau de la ville utilise un filtre caché dans ses lunettes qui trompe la machine",
+ "conclusion": "Sam casse les lunettes en direct : la star tombe à 1",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Kevin"
+   ],
+   "action": "des notes de beauté flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, si t'es beau, tout est gratuit. Moi, on m'a noté deux sur dix. Le bus me coûte un rein.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des notes de beauté flottent au-dessus des têtes [Sam: 2/10] [Kevin: 10/10]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le chauffeur",
+    "Sam"
+   ],
+   "action": "le chauffeur de bus encaisse Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le chauffeur",
+     "line": "Deux sur dix ? Ça fait quinze euros. Et tu t'assois derrière, que les gens te voient pas."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le chauffeur de bus encaisse Sam [Sam: 2/10] [Le chauffeur: 6/10]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère console Sam maladroitement",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "T'as une beauté intérieure, mon chéri. Malheureusement, la machine scanne pas l'intérieur."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère console Sam maladroitement [Sam: 2/10] [Maman: 5/10]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Kevin",
+    "Yanis"
+   ],
+   "action": "Kevin, parfait, reçoit des cadeaux",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Kevin",
+     "line": "Merci, merci. C'est dur d'être parfait, vous savez."
+    }
+   ],
+   "narration": "Kevin, lui, a dix sur dix. Il ne paie rien depuis la maternelle. On lui offre même ses chaussettes.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Kevin, parfait, reçoit des cadeaux [Kevin: 10/10] [Yanis: 4/10]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "chambre",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Yanis maquille Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Bouge pas. Je te fais un contouring. Frère, t'as une tête en forme de frigo."
+    }
+   ],
+   "narration": "Alors Yanis a essayé de me rendre beau.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre, Yanis maquille Sam [Sam: 2/10] [Yanis: 4/10]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Le chauffeur"
+   ],
+   "action": "la note de Sam descend encore",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Résultat : un sur dix. Le chauffeur m'a demandé de payer pour regarder le bus.",
+   "emotion": "tristesse",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, la note de Sam descend encore [Sam: 1/10]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Kevin"
+   ],
+   "action": "Kevin enlève ses lunettes, sa note tombe",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Mais un jour, à la piscine, Kevin a enlevé ses lunettes. Et sa note a disparu. Juste une seconde.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, Kevin enlève ses lunettes, sa note tombe [Kevin: 3/10]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis se regardent, choqués",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Ses lunettes, c'est un filtre ! Il trompe la machine, l'enfoiré !"
+    }
+   ],
+   "narration": "",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, Sam et Yanis se regardent, choqués [Sam: 1/10] [Yanis: 4/10]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Kevin",
+    "Sam"
+   ],
+   "action": "élection du plus beau du lycée, Sam s'approche",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le jour de l'élection du plus beau, devant tout le lycée, je lui ai demandé un selfie.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, élection du plus beau du lycée, Sam s'approche [Kevin: 10/10] [Sam: 1/10]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Kevin",
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam fait tomber les lunettes, la note de Kevin chute",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Kevin",
+     "line": "Me regardez pas ! Rendez-moi mes lunettes, bande de moches !"
+    }
+   ],
+   "narration": "Et j'ai fait tomber ses lunettes.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam fait tomber les lunettes, la note de Kevin chute [Kevin: 1/10] [Sam: 1/10]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Kevin"
+   ],
+   "action": "Sam et Kevin dans le bus, au fond",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Depuis, on est deux au fond du bus. Et franchement, il est plus drôle sans ses lunettes.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et Kevin dans le bus, au fond [Sam: 1/10] [Kevin: 1/10]"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "title": "Les noms à rallonge",
+ "hook": "Dans cette ville, plus ton nom est long, plus t'es noble. Moi je m'appelle Sam. Juste Sam.",
+ "hooks": [
+  "Dans cette ville, plus ton nom est long, plus t'es noble. Moi je m'appelle Sam. Juste Sam.",
+  "Je me suis rajouté quarante prénoms. Le préfet a pleuré.",
+  "Le roi a un nom de dix lignes. J'ai trouvé son vrai prénom."
+ ],
+ "rule": "plus ton nom est long, plus tu es noble ; les noms courts n'ont droit à rien",
+ "protagonist": "Sam, juste Sam",
+ "problem": "avec trois lettres, Sam est en bas de l'échelle sociale",
+ "progression": "humiliations, Sam allonge son nom de façon absurde, découverte du vrai nom du roi",
+ "reveal": "le roi, qui s'appelle officiellement d'un nom de dix lignes, s'appelle en réalité Kevin",
+ "conclusion": "le vrai nom du roi est révélé, les noms courts prennent le pouvoir",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Le baron"
+   ],
+   "action": "des tailles de nom flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, plus ton nom est long, plus t'es noble. Moi je m'appelle Sam. Juste Sam.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des tailles de nom flottent au-dessus des têtes [Sam: 3 lettres] [Le baron: 84 lettres]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le baron",
+    "Sam"
+   ],
+   "action": "un noble pousse Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le baron",
+     "line": "Écarte-toi, Trois-Lettres. Moi c'est Jean-Eudes Gontran Hippolyte de la Tour du Pin. Respecte, sale nom court."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, un noble pousse Sam [Sam: 3 lettres] [Le baron: 84 lettres]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "la prof fait l'appel, saute Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Les noms de moins de dix lettres, vous n'avez pas de chaise. Restez debout."
+    }
+   ],
+   "narration": "À l'appel, la prof ne dit même pas mon nom. Elle dit juste : le petit.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, la prof fait l'appel, saute Sam [Sam: 3 lettres] [La prof: 31 lettres]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Le préfet"
+   ],
+   "action": "Sam déclare un nom gigantesque au préfet",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le préfet",
+     "line": "Sam Kylian Napoléon Dragon Ultra Turbo Wifi… Arrête, je t'en supplie."
+    }
+   ],
+   "narration": "Alors je suis allé à la mairie. Et je me suis rajouté quarante prénoms.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam déclare un nom gigantesque au préfet [Sam: 412 lettres] [Le préfet: 22 lettres]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Le baron"
+   ],
+   "action": "les nobles s'inclinent devant Sam",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Ça a marché. Les nobles se sont inclinés. On m'a donné un château et un cheval qui s'appelle aussi Sam.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, les nobles s'inclinent devant Sam [Sam: 412 lettres] [Le baron: 84 lettres]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le roi"
+   ],
+   "action": "le roi passe, un nom interminable au-dessus de la tête",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Mais le roi, lui, a un nom de dix lignes. Personne ne l'a jamais entendu en entier. Ça prend deux heures.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le roi passe, un nom interminable au-dessus de la tête [Le roi: 2 000 lettres]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis fouillent les archives",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère… regarde le prénom. Regarde le vrai prénom."
+    }
+   ],
+   "narration": "Un jour, aux archives de la mairie, avec Yanis, on a trouvé son acte de naissance.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam et Yanis fouillent les archives [Sam: 412 lettres]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam"
+   ],
+   "action": "gros plan sur le papier, Sam choqué",
+   "camera": "gros plan, secousse",
+   "dialogue": [],
+   "narration": "Sur l'acte, il y avait écrit : Kevin. Juste Kevin.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, gros plan sur le papier, Sam choqué [Sam: 412 lettres]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le roi",
+    "Sam"
+   ],
+   "action": "Sam lit l'acte au micro pendant la fête du roi",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Mesdames et messieurs, voici notre roi : Kevin."
+    }
+   ],
+   "narration": "À la fête nationale, j'ai pris le micro.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam lit l'acte au micro pendant la fête du roi [Le roi: 5 lettres]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le roi"
+   ],
+   "action": "le roi s'effondre, son nom réduit",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le roi",
+     "line": "Ne m'appelez pas Kevin ! Je suis Son Altesse Machin Truc, bande de manants !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le roi s'effondre, son nom réduit [Le roi: 5 lettres]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Le roi"
+   ],
+   "action": "Sam et le roi assis côte à côte",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Depuis, la loi a changé. Tout le monde a le même nom : on s'appelle tous Kevin. C'est le bordel.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et le roi assis côte à côte [Sam: Kevin] [Le roi: Kevin]"
+  }
+ ]
+}

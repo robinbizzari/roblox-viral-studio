@@ -1,0 +1,245 @@
+{
+ "title": "Le temps d'écran",
+ "hook": "Dans cette ville, ton temps d'écran est affiché au-dessus de ta tête. Plus de cinq heures, t'es déclaré zombie. Moi, c'est neuf heures.",
+ "hooks": [
+  "Dans cette ville, ton temps d'écran est affiché au-dessus de ta tête. Plus de cinq heures, t'es déclaré zombie. Moi, c'est neuf heures.",
+  "Ma mère est zombie depuis qu'elle a découvert les vidéos de chats.",
+  "Le maire vend les écrans et les cures de désintox. Bizarre, non ?"
+ ],
+ "rule": "au-delà de cinq heures d'écran par jour, tu deviens un zombie déclaré et tu perds tes droits",
+ "protagonist": "Sam, 9 heures d'écran par jour",
+ "problem": "Sam devient zombie officiel et toute sa famille avec",
+ "progression": "transformation, désintox absurde, découverte que le maire vend les écrans",
+ "reveal": "le maire fabrique les applications les plus addictives pour créer des zombies et vendre des cures",
+ "conclusion": "Sam coupe le WiFi de la ville pendant une heure, tout le monde redevient humain et découvre les gens autour",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des temps d'écran flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton temps d'écran est affiché au-dessus de ta tête. Plus de cinq heures, t'es déclaré zombie. Moi, c'est neuf heures.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des temps d'écran flottent au-dessus des têtes [Sam: 9 h] [Yanis: 4 h 58]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le policier",
+    "Sam"
+   ],
+   "action": "le policier colle une étiquette zombie sur Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le policier",
+     "line": "Neuf heures ? Zombie. Tu marches les bras tendus maintenant, c'est la loi."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le policier colle une étiquette zombie sur Sam [Sam: 9 h] [Le policier: 2 h]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère regarde son téléphone sans lever les yeux",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Sam, ton dîner est dans le frigo. Enfin je crois. Tu es qui, déjà ?"
+    }
+   ],
+   "narration": "Ma mère aussi est zombie. Depuis qu'elle a découvert les vidéos de chats.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère regarde son téléphone sans lever les yeux [Maman: 14 h] [Sam: 9 h]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Yanis à 4 h 58 refuse de toucher son téléphone",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, je suis à deux minutes de devenir zombie. Me montre plus jamais une vidéo de chute."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Yanis à 4 h 58 refuse de toucher son téléphone [Sam: 9 h] [Yanis: 4 h 58]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire inaugure un centre de désintox payant",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Guérissez, chers zombies. Carte bancaire acceptée."
+    }
+   ],
+   "narration": "Le maire a ouvert un centre de désintox. Mille euros la semaine. Et devinez qui vend les téléphones de la ville ?",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire inaugure un centre de désintox payant [Le maire: 0 h]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire",
+    "Le boulanger"
+   ],
+   "action": "le maire montre un graphique à un associé",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Rendez l'appli encore plus addictive. Plus de zombies, plus de cures. On est riches, abruti."
+    }
+   ],
+   "narration": "Un jour, en livrant des croissants à la mairie, j'ai entendu une réunion.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le maire montre un graphique à un associé [Le maire: 0 h]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis découvrent le boîtier WiFi central",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le maire créait les zombies pour les soigner. Alors on a trouvé le WiFi central. Une grosse boîte, derrière son bureau.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam et Yanis découvrent le boîtier WiFi central [Sam: 9 h] [Yanis: 4 h 58]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam débranche le WiFi",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [],
+   "narration": "Et je l'ai débranché. Une heure. Juste une heure.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "flash blanc",
+   "visual_prompt": "bureau, Sam débranche le WiFi [Sam: 9 h]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Maman",
+    "Sam",
+    "Le policier"
+   ],
+   "action": "les gens lèvent les yeux de leurs téléphones",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Sam ? Mon fils ? T'as grandi ! Et t'as une moustache, c'est dégueulasse."
+    }
+   ],
+   "narration": "Toute la ville a levé les yeux. Pour la première fois depuis des années.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, les gens lèvent les yeux de leurs téléphones [Maman: 0 h] [Sam: 0 h]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire secoue un téléphone sans réseau",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Rebranchez le WiFi ! Vous allez vous parler entre vous ! C'est dangereux !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, le maire secoue un téléphone sans réseau [Le maire: 0 h]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis regardent la ville",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Depuis, on coupe le WiFi une heure par jour. Le maire est devenu zombie. Il regarde des vidéos de chats.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et Yanis regardent la ville [Le maire: 12 h] [Sam: 3 h]"
+  }
+ ]
+}

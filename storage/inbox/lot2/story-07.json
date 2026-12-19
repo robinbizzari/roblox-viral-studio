@@ -1,0 +1,240 @@
+{
+ "title": "Les flemmards du matin",
+ "hook": "Dans cette ville, ton heure de réveil s'affiche au-dessus de ta tête. Moi, c'est onze heures quarante-sept.",
+ "hooks": [
+  "Dans cette ville, ton heure de réveil s'affiche au-dessus de ta tête. Moi, c'est onze heures quarante-sept.",
+  "Après huit heures, t'as plus le droit d'acheter du pain. Je mange des biscottes depuis trois ans.",
+  "Le maire se lève à cinq heures. Enfin, son réveil."
+ ],
+ "rule": "ceux qui se lèvent après 8 h sont classés flemmards et n'ont plus le droit d'entrer à la boulangerie",
+ "protagonist": "Sam, réveillé à 11 h 47",
+ "problem": "Sam est traité comme un fainéant par toute la ville",
+ "progression": "humiliation, tentatives de réveil absurdes, enquête sur le maire matinal",
+ "reveal": "le maire, affiché à 5 h, fait sonner son réveil puis se rendort jusqu'à midi",
+ "conclusion": "Sam filme le maire en pyjama à midi et tout le monde a le droit de dormir",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des heures de réveil flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton heure de réveil s'affiche au-dessus de ta tête. Moi, c'est onze heures quarante-sept.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des heures de réveil flottent au-dessus des têtes [Sam: 11:47] [Yanis: 7:58]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "le boulanger chasse Sam avec une baguette",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Onze heures quarante-sept ? Les flemmards, c'est biscottes. Dehors, gros dormeur !"
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, le boulanger chasse Sam avec une baguette [Sam: 11:47] [Le boulanger: 4:00]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "la prof montre Sam du doigt",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Regardez bien, les enfants. Voilà à quoi ressemble l'échec. Il s'appelle Sam."
+    }
+   ],
+   "narration": "",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, la prof montre Sam du doigt [Sam: 11:47] [La prof: 6:00]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam installe dix réveils autour de son lit",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Alors j'ai mis dix réveils. Réglés à six heures.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Sam installe dix réveils autour de son lit [Sam: 11:47]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "chambre",
+   "characters": [
+    "Sam",
+    "Maman"
+   ],
+   "action": "les réveils sonnent, Sam dort, la mère hurle",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Sam ! Éteins tes réveils de merde, je suis devenue quelqu'un de bien malgré moi !"
+    }
+   ],
+   "narration": "J'ai dormi pendant les dix. Ma mère, elle, s'est réveillée à six heures pour la première fois de sa vie.",
+   "emotion": "comique",
+   "sound_effects": [
+    "clang"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre, les réveils sonnent, Sam dort, la mère hurle [Sam: 11:52] [Maman: 6:00]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire salue, affiché à 5 h",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Le succès appartient à ceux qui se lèvent tôt."
+    }
+   ],
+   "narration": "Pendant ce temps, le maire est affiché à cinq heures du matin. Tous les jours. Il donne des conférences sur la discipline.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire salue, affiché à 5 h [Le maire: 5:00]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis devant la maison du maire avant l'aube",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Gros, c'est la première fois que tu vois le soleil se lever."
+    }
+   ],
+   "narration": "Un matin, avec Yanis, on est allés voir à cinq heures pile.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam et Yanis devant la maison du maire avant l'aube [Sam: 4:59] [Yanis: 4:59]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "chambre",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire éteint son réveil et se rendort",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Cinq heures. Le réveil du maire sonne. La machine enregistre. Et il se rendort.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre, le maire éteint son réveil et se rendort [Le maire: 5:00]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "chambre",
+   "characters": [
+    "Sam",
+    "Le maire"
+   ],
+   "action": "à midi, Sam filme le maire en pyjama",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Qui est là ? Sortez de ma chambre, petits connards !"
+    }
+   ],
+   "narration": "Je l'ai filmé jusqu'à midi. Il ronflait comme une tondeuse.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre, à midi, Sam filme le maire en pyjama [Le maire: 5:00]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Le boulanger"
+   ],
+   "action": "toute la ville regarde la vidéo sur un téléphone",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "La vidéo a fait le tour de la ville. Et la loi des flemmards a été supprimée.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, toute la ville regarde la vidéo sur un téléphone [Sam: 11:47] [Yanis: 7:58]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Sam",
+    "Le boulanger"
+   ],
+   "action": "Sam achète enfin un croissant",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Premier croissant de ma vie. Il était froid. Il était midi.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "boulangerie, Sam achète enfin un croissant [Sam: 11:47]"
+  }
+ ]
+}

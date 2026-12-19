@@ -1,0 +1,244 @@
+{
+ "title": "Le salaire en abonnés",
+ "hook": "Dans cette ville, ton nombre d'abonnés, c'est ton salaire. Moi j'en ai trois. Dont ma mère.",
+ "hooks": [
+  "Dans cette ville, ton nombre d'abonnés, c'est ton salaire. Moi j'en ai trois. Dont ma mère.",
+  "J'ai fait une danse ridicule pour gagner un abonné. J'en ai perdu deux.",
+  "L'influenceuse du quartier a dix millions d'abonnés. Je les ai rencontrés."
+ ],
+ "rule": "un abonné égale un euro par mois ; zéro abonné, zéro salaire",
+ "protagonist": "Sam, 3 abonnés dont sa mère",
+ "problem": "Sam ne peut rien acheter avec 3 abonnés",
+ "progression": "galères, tentative de devenir viral, découverte des faux abonnés",
+ "reveal": "les millions d'abonnés de l'influenceuse sont des pauvres payés pour la suivre",
+ "conclusion": "les faux abonnés se désabonnent tous en même temps",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Lola"
+   ],
+   "action": "des compteurs d'abonnés flottent, une influenceuse brille",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton nombre d'abonnés, c'est ton salaire. Moi j'en ai trois. Dont ma mère.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des compteurs d'abonnés flottent, une influenceuse brille [Sam: 3] [Lola: 10 M]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère menace de se désabonner",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Range ta chambre ou je me désabonne. Et là t'auras deux euros, gros nul."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère menace de se désabonner [Sam: 3] [Maman: 87]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "Sam compte ses pièces",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Demi-baguette pour le sans-abonnés. Et tu dis merci."
+    }
+   ],
+   "narration": "Avec trois euros par mois, je peux m'acheter une demi-baguette. Par mois.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, Sam compte ses pièces [Sam: 3] [Le boulanger: 4 000]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam fait une danse ridicule",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, arrête, t'es en train de perdre des abonnés en direct."
+    }
+   ],
+   "narration": "Alors j'ai voulu devenir viral. J'ai fait une danse.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Sam fait une danse ridicule [Sam: 1] [Yanis: 250]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Lola"
+   ],
+   "action": "Lola marche avec un énorme compteur",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Pendant ce temps, Lola, l'influenceuse, a dix millions d'abonnés. Elle a acheté la mairie.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Lola marche avec un énorme compteur [Lola: 10 M]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis entrent dans un sous-sol",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Mais un jour, j'ai suivi un de ses abonnés. Il est entré dans une cave.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir, Sam et Yanis entrent dans un sous-sol [Sam: 1] [Yanis: 250]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "prison",
+   "characters": [
+    "Monsieur Ferreira",
+    "Yanis"
+   ],
+   "action": "des gens enfermés regardent des téléphones",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Ferreira",
+     "line": "On a un euro par jour pour aimer ses vidéos. Même celle où elle mange une salade."
+    }
+   ],
+   "narration": "Dans la cave, il y avait des milliers de gens. Tous payés pour liker Lola.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "prison, des gens enfermés regardent des téléphones [Monsieur Ferreira: 0]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "prison",
+   "characters": [
+    "Sam",
+    "Monsieur Ferreira"
+   ],
+   "action": "Sam parle aux faux abonnés",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Et si vous vous désabonniez tous ? En même temps ?"
+    }
+   ],
+   "narration": "Ses dix millions d'abonnés, c'étaient les pauvres de la ville.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "prison, Sam parle aux faux abonnés [Sam: 1]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Lola"
+   ],
+   "action": "le compteur de Lola tombe à zéro",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Lola",
+     "line": "Non non non ! Revenez, bande de traîtres !"
+    }
+   ],
+   "narration": "À midi pile, dix millions de gens ont appuyé sur se désabonner.",
+   "emotion": "joie",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, le compteur de Lola tombe à zéro [Lola: 0]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Monsieur Ferreira",
+    "Yanis"
+   ],
+   "action": "Sam a soudain beaucoup d'abonnés",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et ils se sont tous abonnés à moi. Pour me remercier.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, Sam a soudain beaucoup d'abonnés [Sam: 10 M] [Yanis: 251]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère sourit, intéressée",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Mon fils chéri ! Tu sais que je t'ai toujours suivi, hein ?"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "cuisine, la mère sourit, intéressée [Sam: 10 M]"
+  }
+ ]
+}

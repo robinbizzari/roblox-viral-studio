@@ -1,0 +1,243 @@
+{
+ "title": "La police du sourire",
+ "hook": "Dans cette ville, la police note ton sourire. Sous cinq sur dix, t'as une amende. Moi, j'ai une tête triste de naissance.",
+ "hooks": [
+  "Dans cette ville, la police note ton sourire. Sous cinq sur dix, t'as une amende. Moi, j'ai une tête triste de naissance.",
+  "J'ai eu une amende à un enterrement.",
+  "Le chef de la police sourit tout le temps. Même pendant les arrestations."
+ ],
+ "rule": "la police note ton visage de 1 à 10 ; sous 5, amende pour tête de déprime",
+ "protagonist": "Sam, qui a une tête triste naturelle",
+ "problem": "Sam croule sous les amendes à cause de sa tête de base",
+ "progression": "amendes absurdes, sourire forcé, découverte que le chef de la police est le plus triste de tous",
+ "reveal": "le chef de la police porte un masque souriant parce qu'il est malheureux depuis des années",
+ "conclusion": "Sam fait enlever le masque au chef, la ville supprime la loi et le chef pleure enfin",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Le policier"
+   ],
+   "action": "des notes de sourire flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, la police note ton sourire. Sous cinq sur dix, t'as une amende. Moi, j'ai une tête triste de naissance.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des notes de sourire flottent au-dessus des têtes [Sam: 2/10] [Le policier: 9/10]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le policier",
+    "Sam"
+   ],
+   "action": "le policier tend une amende",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le policier",
+     "line": "Deux sur dix. Tête de lundi matin. Quatre-vingt-dix euros. Et souris quand tu paies, sale déprimé."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le policier tend une amende [Sam: 2/10] [Le policier: 9/10]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Yanis tire les joues de Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Souris, frère ! Pense à un truc drôle ! Pense à la tête de Kevin !"
+    }
+   ],
+   "narration": "J'ai eu une amende à un enterrement. Une à la cantine. Et une pendant que je dormais.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, Yanis tire les joues de Sam [Sam: 3/10] [Yanis: 7/10]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère scotche les joues de Sam en sourire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Voilà. Avec ce scotch, t'as un sourire de champion. Ne mange plus jamais, mon chéri."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère scotche les joues de Sam en sourire [Sam: 6/10] [Maman: 5/10]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le chef de la police"
+   ],
+   "action": "le chef de la police sourit de façon effrayante",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le chef de la police",
+     "line": "Souriez, vous êtes arrêtés !"
+    }
+   ],
+   "narration": "Et puis il y a le chef de la police. Dix sur dix. Il sourit même pendant les arrestations. C'est flippant.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le chef de la police sourit de façon effrayante [Le chef de la police: 10/10]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam suit le chef la nuit",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Un soir, après le travail, je l'ai suivi.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam suit le chef la nuit [Sam: 2/10]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Le chef de la police"
+   ],
+   "action": "le chef enlève un masque souriant et pleure",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le chef de la police",
+     "line": "Je suis triste depuis vingt ans. Et j'ai pas le droit de le dire."
+    }
+   ],
+   "narration": "Chez lui, il a enlevé son visage. C'était un masque. En dessous, il pleurait.",
+   "emotion": "tristesse",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, le chef enlève un masque souriant et pleure [Le chef de la police: 1/10]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam",
+    "Le chef de la police"
+   ],
+   "action": "Sam et le chef se regardent",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Moi aussi j'ai une tête triste, monsieur. On pourrait être tristes ensemble ?"
+    }
+   ],
+   "narration": "",
+   "emotion": "émotion",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Sam et le chef se regardent [Sam: 2/10] [Le chef de la police: 1/10]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le chef de la police",
+    "Sam"
+   ],
+   "action": "le chef enlève son masque devant toute la ville",
+   "camera": "zoom brutal",
+   "dialogue": [],
+   "narration": "Le lendemain, devant toute la ville, il a enlevé son masque.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le chef enlève son masque devant toute la ville [Le chef de la police: 1/10]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le policier",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "les habitants enlèvent leurs faux sourires",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le policier",
+     "line": "J'ai jamais aimé sourire, putain ! Ça me fait mal aux dents !"
+    }
+   ],
+   "narration": "Et tout le monde a arrêté de faire semblant. Ma mère a décollé son scotch. Le policier a pleuré dans son képi.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, les habitants enlèvent leurs faux sourires [Le policier: 3/10] [Maman: 4/10]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Le chef de la police"
+   ],
+   "action": "Sam et le chef assis sur un banc, l'air triste mais bien",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "La loi a été supprimée. Maintenant, le chef et moi, on fait la tête ensemble sur un banc. Et franchement, on est heureux.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et le chef assis sur un banc, l'air triste mais bien [Sam: 2/10] [Le chef de la police: 2/10]"
+  }
+ ]
+}

@@ -60,24 +60,26 @@ for i in range(10):
                        haircol=hx(_rng.choice(["1b1b1b", "3a2618", "6b3e1f", "e0b64a", "c0392b"])), score=str(_rng.choice([4, 6, 8, 9, 10, 12, 13, 15, 16, 5])))
 
 def tag_col(s):
-    try: v = float(s.replace(",", "."))
-    except ValueError: return (1, 1, 1)
+    try: v = float(s.replace(",", ".").rstrip(" %€"))
+    except ValueError: return hx("ffd60a")
     return hx("4cd964") if v >= 14 else hx("ffd60a") if v >= 10 else hx("ff9f0a") if v >= 5 else hx("ff3b30")
 
-def draw_tag(c, s, cx, cy, u, sc=1.0, glow=0):
+def draw_tag(c, s, cx, cy, u, sc=1.0, glow=0, label=""):
+    """Statut affiché au-dessus de la tête (prix, score, %…). label : petit préfixe facultatif."""
     if sc <= 0.01: return
     c.save(); c.translate(cx, cy); c.scale(sc, sc)
     col = tag_col(s); fs = 0.62 * u
     c.select_font_face("Poppins Black"); c.set_font_size(fs); tw = c.text_extents(s)[4]
-    c.select_font_face("Poppins Bold"); c.set_font_size(fs * 0.38); lw = c.text_extents("MOY.")[4]
-    w = tw + lw + 0.75 * u; h = 0.92 * u
+    lw = 0
+    if label: c.select_font_face("Poppins Bold"); c.set_font_size(fs * 0.38); lw = c.text_extents(label)[4] + 0.12 * u
+    w = tw + lw + 0.6 * u; h = 0.92 * u
     if glow:
         for k in range(6, 0, -1):
             rrect(c, -w / 2 - k * 6, -h / 2 - k * 6, w + k * 12, h + k * 12, h / 2 + k * 6); fill(c, col, 0.06 * glow)
     rrect(c, -w / 2, -h / 2, w, h, 0.22 * u); fill(c, (0.06, 0.06, 0.09), 0.92)
     rrect(c, -w / 2, -h / 2, w, h, 0.22 * u); c.set_line_width(0.07 * u); c.set_source_rgb(*col); c.stroke()
-    text(c, "MOY.", -w / 2 + 0.3 * u, 0, fs * 0.38, (0.75, 0.75, 0.8), "Poppins Bold", anchor="l")
-    text(c, s, -w / 2 + 0.42 * u + lw, -0.02 * u, fs, col, anchor="l")
+    if label: text(c, label, -w / 2 + 0.3 * u, 0, fs * 0.38, (0.75, 0.75, 0.8), "Poppins Bold", anchor="l")
+    text(c, s, -w / 2 + 0.3 * u + lw, -0.02 * u, fs, col, anchor="l")
     c.restore()
 
 def arm(c, px, py, u, ang, shirt, skin, d):

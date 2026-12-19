@@ -1,0 +1,239 @@
+{
+ "title": "Le signe interdit",
+ "hook": "Dans cette ville, ton signe astrologique décide de tes droits. Je suis Poisson. J'ai pas le droit de nager.",
+ "hooks": [
+  "Dans cette ville, ton signe astrologique décide de tes droits. Je suis Poisson. J'ai pas le droit de nager.",
+  "Les Béliers n'ont pas le droit de courir. Ils marchent en crabe.",
+  "L'horoscope de la ville est écrit par le maire. Et il n'aime pas les Poissons."
+ ],
+ "rule": "chaque signe a ses interdits ; les Béliers n'ont pas le droit de courir, les Poissons pas le droit de nager",
+ "protagonist": "Sam, Poisson, champion de natation interdit de piscine",
+ "problem": "Sam est le meilleur nageur mais les Poissons sont interdits de piscine",
+ "progression": "interdictions absurdes, faux signe, découverte de l'horoscope truqué",
+ "reveal": "l'astrologue officiel de la ville écrit l'horoscope selon les signes qui ont voté contre le maire",
+ "conclusion": "Sam publie un faux horoscope qui interdit au maire de mentir ; la ville arrête de croire l'horoscope",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des signes astrologiques flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ton signe astrologique décide de tes droits. Je suis Poisson. J'ai pas le droit de nager.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des signes astrologiques flottent au-dessus des têtes [Sam: Poisson] [Yanis: Bélier]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Yanis",
+    "Le policier"
+   ],
+   "action": "Yanis marche en crabe sous l'œil du policier",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le policier",
+     "line": "Plus lentement, le Bélier. Et sur le côté. Ridicule, mais c'est la loi."
+    }
+   ],
+   "narration": "Yanis est Bélier. Les Béliers n'ont pas le droit de courir. Il marche en crabe.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Yanis marche en crabe sous l'œil du policier [Yanis: Bélier] [Le policier: Lion]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Le maître-nageur",
+    "Sam"
+   ],
+   "action": "le maître-nageur bloque Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maître-nageur",
+     "line": "Poisson ? Interdit. Va nager dans ta baignoire, espèce de sardine."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine, le maître-nageur bloque Sam [Sam: Poisson] [Le maître-nageur: Taureau]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère lit l'horoscope à voix haute, paniquée",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "L'horoscope dit : Poissons, interdiction de manger du poisson cette semaine. On mange quoi, alors ? Toi ?"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère lit l'horoscope à voix haute, paniquée [Sam: Poisson] [Maman: Vierge]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "L'astrologue"
+   ],
+   "action": "l'astrologue officiel en grande cape",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "L'horoscope est écrit chaque matin par l'astrologue officiel. Personne ne l'a jamais vu regarder une étoile.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, l'astrologue officiel en grande cape [L'astrologue: Scorpion]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "L'astrologue",
+    "Le maire"
+   ],
+   "action": "le maire dicte à l'astrologue",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Les Poissons ont voté contre moi. Interdits de tout. Même de respirer sous l'eau."
+    }
+   ],
+   "narration": "Un soir, à la mairie, je l'ai vu écrire l'horoscope. Avec le maire à côté.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le maire dicte à l'astrologue [Le maire: Capricorne] [L'astrologue: Scorpion]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis trouvent le carnet des horoscopes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "L'horoscope, c'était juste la vengeance du maire. Alors j'ai piqué le carnet.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam et Yanis trouvent le carnet des horoscopes [Sam: Poisson] [Yanis: Bélier]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam écrit un faux horoscope",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Sam",
+     "line": "Capricornes : interdiction de mentir. Sinon votre moustache tombe."
+    }
+   ],
+   "narration": "",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Sam écrit un faux horoscope [Sam: Poisson] [Yanis: Bélier]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire ment pendant un discours, la foule le regarde",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Je n'ai jamais touché à l'horoscope ! Pourquoi vous fixez ma lèvre, bande de tarés ?"
+    }
+   ],
+   "narration": "Le lendemain, le maire a fait un discours. Et il a menti, comme d'habitude. Toute la ville a regardé sa moustache.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, le maire ment pendant un discours, la foule le regarde [Le maire: Capricorne]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "cour du lycée",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "la foule rit, les gens enlèvent leurs signes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Sa moustache n'est pas tombée. Évidemment. Mais tout le monde a compris que l'horoscope, c'était du flan.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, la foule rit, les gens enlèvent leurs signes [Sam: Poisson] [Yanis: Bélier]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "piscine",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam nage, Yanis court autour du bassin",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Maintenant, je nage. Yanis court. Et le maire, Capricorne, n'a plus le droit de faire de discours. C'est moi qui ai écrit son horoscope.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "piscine, Sam nage, Yanis court autour du bassin [Sam: Poisson] [Yanis: Bélier]"
+  }
+ ]
+}

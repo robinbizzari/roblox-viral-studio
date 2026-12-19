@@ -1,0 +1,240 @@
+{
+ "title": "La batterie de vie",
+ "hook": "Dans cette ville, ta batterie de téléphone est affichée au-dessus de ta tête. Sous vingt pour cent, t'es un sous-humain.",
+ "hooks": [
+  "Dans cette ville, ta batterie de téléphone est affichée au-dessus de ta tête. Sous vingt pour cent, t'es un sous-humain.",
+  "Moi je suis à trois pour cent depuis ma naissance.",
+  "Le riche du quartier est toujours à cent pour cent. Même la nuit."
+ ],
+ "rule": "sous 20 % de batterie, tu n'as plus le droit d'entrer dans les magasins ni de parler aux gens à 100 %",
+ "protagonist": "Sam, éternellement à 3 %",
+ "problem": "Sam est rejeté partout à cause de sa batterie",
+ "progression": "rejets, chargeurs interdits aux pauvres, enquête au marché noir",
+ "reveal": "le roi des chargeurs vole la batterie des pauvres la nuit pour rester à 100 %",
+ "conclusion": "Sam débranche tout le monde et rend la batterie à la ville",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des pourcentages de batterie flottent au-dessus des gens",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ta batterie de téléphone est affichée au-dessus de ta tête. Sous vingt pour cent, t'es un sous-humain.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des pourcentages de batterie flottent au-dessus des gens [Sam: 3 %] [Yanis: 55 %]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "le boulanger refuse de servir Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Trois pour cent ? On sert pas les déchargés ici. Va te recharger, clochard."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, le boulanger refuse de servir Sam [Sam: 3 %] [Le boulanger: 90 %]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "Sam est assis tout au fond, seul",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Les moins de vingt pour cent, vous parlez pas. Vous économisez votre énergie."
+    }
+   ],
+   "narration": "À l'école, les déchargés sont au fond. Près de la poubelle.",
+   "emotion": "injustice",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, Sam est assis tout au fond, seul [Sam: 3 %] [La prof: 80 %]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère cache le chargeur",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Pas touche, il est pour moi. T'avais qu'à naître riche."
+    }
+   ],
+   "narration": "Les chargeurs coûtent mille euros. Ma mère cache le seul qu'on a.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère cache le chargeur [Sam: 3 %] [Maman: 22 %]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Monsieur Charge"
+   ],
+   "action": "un homme en costume, batterie pleine, passe en souriant",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Et puis il y a Monsieur Charge. Toujours à cent pour cent. Même à quatre heures du matin.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, un homme en costume, batterie pleine, passe en souriant [Monsieur Charge: 100 %]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue la nuit",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis le suivent dans la rue la nuit",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Si on se fait griller, on finit à zéro, gros."
+    }
+   ],
+   "narration": "Une nuit, avec Yanis, on l'a suivi.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue la nuit, Sam et Yanis le suivent dans la rue la nuit [Sam: 3 %] [Yanis: 41 %]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Monsieur Charge",
+    "Maman"
+   ],
+   "action": "Monsieur Charge branche un câble sur la mère endormie",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Il rentrait dans les maisons. Et il branchait un câble sur les gens qui dormaient.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Monsieur Charge branche un câble sur la mère endormie [Maman: 22 %] [Monsieur Charge: 100 %]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam",
+    "Monsieur Charge"
+   ],
+   "action": "Sam surprend le voleur",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Charge",
+     "line": "Toi, le trois pour cent, ferme ta gueule et retourne dormir."
+    }
+   ],
+   "narration": "Ma mère perdait de la batterie. Lui, il en gagnait.",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "chambre la nuit, Sam surprend le voleur [Sam: 3 %] [Monsieur Charge: 100 %]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "chambre la nuit",
+   "characters": [
+    "Sam",
+    "Monsieur Charge"
+   ],
+   "action": "Sam retourne le câble",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [],
+   "narration": "Alors j'ai retourné le câble.",
+   "emotion": "révélation",
+   "sound_effects": [
+    "whoosh",
+    "boom"
+   ],
+   "transition": "flash blanc",
+   "visual_prompt": "chambre la nuit, Sam retourne le câble [Sam: 100 %] [Monsieur Charge: 2 %]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "tout le quartier est à 100 %",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le lendemain, tout le quartier était chargé. Et Monsieur Charge faisait la manche devant la boulangerie.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, tout le quartier est à 100 % [Sam: 100 %] [Yanis: 100 %] [Maman: 100 %]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Monsieur Charge"
+   ],
+   "action": "Monsieur Charge tend la main, à 1 %",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Charge",
+     "line": "Vous auriez pas un petit pourcentage, s'il vous plaît ?"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Monsieur Charge tend la main, à 1 % [Monsieur Charge: 1 %]"
+  }
+ ]
+}

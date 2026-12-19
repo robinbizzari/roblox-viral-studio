@@ -1,0 +1,232 @@
+{
+ "title": "Le ticket de naissance",
+ "hook": "Dans cette ville, à la naissance, on tire un ticket. C'est ta place dans toutes les files d'attente de ta vie. Moi, j'ai le numéro quatre-vingt-dix-neuf mille.",
+ "hooks": [
+  "Dans cette ville, à la naissance, on tire un ticket. C'est ta place dans toutes les files d'attente de ta vie. Moi, j'ai le numéro quatre-vingt-dix-neuf mille.",
+  "J'attends pour aller aux toilettes depuis mardi.",
+  "Le boulanger a le numéro un. Depuis trois générations."
+ ],
+ "rule": "à la naissance, tu tires un numéro ; il décide de ta place partout, pour toujours",
+ "protagonist": "Sam, numéro 99 999",
+ "problem": "Sam passe sa vie à attendre : à la boulangerie, chez le docteur, même pour aller aux toilettes",
+ "progression": "attentes absurdes, enquête sur la machine des naissances, découverte de la triche du boulanger",
+ "reveal": "le boulanger, numéro 1, possède la machine et donne les bons numéros aux familles qui lui achètent des gâteaux",
+ "conclusion": "Sam casse la machine : toute la ville retire au sort et le boulanger tombe dernier",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des numéros de ticket flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, à la naissance, on tire un ticket. C'est ta place dans toutes les files d'attente de ta vie. Moi, j'ai le numéro quatre-vingt-dix-neuf mille.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des numéros de ticket flottent au-dessus des têtes [Sam: n°99 999] [Yanis: n°512]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Sam"
+   ],
+   "action": "une file immense, Sam tout au bout",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Quatre-vingt-dix-neuf mille ? Reviens dans six mois, il me restera peut-être une miette."
+    }
+   ],
+   "narration": "",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, une file immense, Sam tout au bout [Sam: n°99 999] [Le boulanger: n°1]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam attend devant les toilettes, grimaçant",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "J'attends pour aller aux toilettes depuis mardi. Je ne bois plus rien. Je suis sec comme un biscuit.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir, Sam attend devant les toilettes, grimaçant [Sam: n°99 999]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère raconte la naissance de Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Le jour de ta naissance, j'ai tiré le ticket. Quatre-vingt-dix-neuf mille. J'ai voulu te reposer."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère raconte la naissance de Sam [Sam: n°99 999] [Maman: n°40 210]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le boulanger"
+   ],
+   "action": "le boulanger passe devant tout le monde",
+   "camera": "gros plan",
+   "dialogue": [],
+   "narration": "Le boulanger, lui, a le numéro un. Son père aussi. Son grand-père aussi. Bizarre, non ?",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le boulanger passe devant tout le monde [Le boulanger: n°1]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger",
+    "Le riche"
+   ],
+   "action": "le boulanger tend un ticket contre un gâteau énorme",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Un gâteau à trois cents euros, et ton bébé aura le numéro deux. Marché conclu, gros portefeuille."
+    }
+   ],
+   "narration": "Un matin, très tôt, je l'ai vu derrière sa boutique. Avec la machine des naissances.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, le boulanger tend un ticket contre un gâteau énorme [Le boulanger: n°1] [Le riche: n°3]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis regardent la machine",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Yanis",
+     "line": "Frère, toute notre vie, on a attendu à cause d'une tarte aux fraises."
+    }
+   ],
+   "narration": "La machine des naissances était dans la boulangerie. Les bons numéros se vendaient avec les gâteaux.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, Sam et Yanis regardent la machine [Sam: n°99 999] [Yanis: n°512]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam secoue la machine qui explose en tickets",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [],
+   "narration": "Alors j'ai secoué la machine. Fort. Très fort.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom",
+    "whoosh"
+   ],
+   "transition": "flash blanc",
+   "visual_prompt": "boulangerie, Sam secoue la machine qui explose en tickets [Sam: n°99 999]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "des tickets pleuvent sur la ville, les numéros changent",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Des milliers de tickets sont tombés sur la ville. Tout le monde a eu un nouveau numéro. Au hasard. Le vrai hasard.",
+   "emotion": "joie",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue en plein jour, des tickets pleuvent sur la ville, les numéros changent [Sam: n°7] [Yanis: n°3] [Maman: n°12]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "boulangerie",
+   "characters": [
+    "Le boulanger"
+   ],
+   "action": "le boulanger tout au bout de la file, numéro énorme",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le boulanger",
+     "line": "Cent mille ? Moi ? Dans ma propre boulangerie ? C'est un scandale, bande de voleurs !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, le boulanger tout au bout de la file, numéro énorme [Le boulanger: n°100 000]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "couloir",
+   "characters": [
+    "Sam"
+   ],
+   "action": "Sam entre enfin aux toilettes, soulagé",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Moi, j'ai le numéro sept. Je suis allé aux toilettes. Meilleur jour de ma vie.",
+   "emotion": "soulagement",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "couloir, Sam entre enfin aux toilettes, soulagé [Sam: n°7]"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "title": "Les points rouges",
+ "hook": "Dans cette ville, chaque mensonge fait apparaître un point rouge. À dix, c'est la prison. Moi, j'en ai neuf.",
+ "hooks": [
+  "Dans cette ville, chaque mensonge fait apparaître un point rouge. À dix, c'est la prison. Moi, j'en ai neuf.",
+  "Ma copine m'a demandé si elle avait grossi.",
+  "Le président n'a jamais menti. Pas une seule fois. C'est ça qui est louche."
+ ],
+ "rule": "au-delà de dix mensonges, tu vas en prison ; le compteur ne redescend jamais",
+ "protagonist": "Sam, 9 mensonges",
+ "problem": "à un mensonge de la prison, Sam doit survivre à une journée où tout le monde lui pose des questions pièges",
+ "progression": "questions pièges, mensonge évité de justesse, découverte du président à zéro",
+ "reveal": "le président n'a jamais menti : il fait mentir son sosie à sa place, qui est en prison",
+ "conclusion": "Sam ramène le vrai sosie au tribunal ; le président explose son compteur en niant",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des compteurs rouges flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, chaque mensonge fait apparaître un point rouge. À dix, c'est la prison. Moi, j'en ai neuf.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des compteurs rouges flottent au-dessus des têtes [Sam: 9] [Yanis: 2]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère tend une assiette suspecte",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Tu aimes mon gratin ? Réfléchis bien, mon fils. Réfléchis très bien."
+    }
+   ],
+   "narration": "",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère tend une assiette suspecte [Sam: 9] [Maman: 4]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Sam",
+    "Maman"
+   ],
+   "action": "Sam transpire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "narrateur",
+     "line": "J'ai répondu la vérité."
+    },
+    {
+     "character": "Sam",
+     "line": "Ton gratin, on dirait du vomi de chien, maman."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, Sam transpire [Sam: 9] [Maman: 4]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "La prof",
+    "Sam"
+   ],
+   "action": "la prof pose une question piège",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Sam, tu as fait tes devoirs ?"
+    },
+    {
+     "character": "Sam",
+     "line": "Non madame. Et j'ai jamais fait un seul devoir de ma vie."
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, la prof pose une question piège [Sam: 9] [La prof: 7]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le président"
+   ],
+   "action": "le président fait un discours, compteur à zéro",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le président",
+     "line": "Je n'ai jamais menti au peuple."
+    }
+   ],
+   "narration": "Et puis il y a le président. Zéro mensonge. En quarante ans de politique. Pas un seul.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le président fait un discours, compteur à zéro [Le président: 0]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "prison",
+   "characters": [
+    "Monsieur Ferreira"
+   ],
+   "action": "un prisonnier identique au président, avec 400 points",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Un jour, à la prison, en visitant mon oncle, j'ai vu un homme. Le même visage que le président. Avec quatre cents mensonges.",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "prison, un prisonnier identique au président, avec 400 points [Monsieur Ferreira: 400]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "prison",
+   "characters": [
+    "Monsieur Ferreira",
+    "Sam"
+   ],
+   "action": "le prisonnier raconte son histoire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Monsieur Ferreira",
+     "line": "Je suis son sosie. Il me paie pour dire ses mensonges à sa place. Moi, je prends les points."
+    }
+   ],
+   "narration": "",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "prison, le prisonnier raconte son histoire [Monsieur Ferreira: 400] [Sam: 9]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le président",
+    "Sam",
+    "Monsieur Ferreira"
+   ],
+   "action": "Sam entre au tribunal avec le sosie",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Alors je l'ai fait sortir. Direction le tribunal, devant les caméras.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam entre au tribunal avec le sosie [Le président: 0] [Sam: 9]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le président"
+   ],
+   "action": "le président nie, son compteur explose",
+   "camera": "zoom brutal, secousse",
+   "dialogue": [
+    {
+     "character": "Le président",
+     "line": "Je ne connais pas cet homme ! Je n'ai jamais vu ce sale menteur de ma vie !"
+    }
+   ],
+   "narration": "",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le président nie, son compteur explose [Le président: 3]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le président"
+   ],
+   "action": "le compteur du président grimpe à toute vitesse",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "À chaque phrase, son compteur montait. Trois. Dix. Cinquante.",
+   "emotion": "joie",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le compteur du président grimpe à toute vitesse [Le président: 50]"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Monsieur Ferreira"
+   ],
+   "action": "Sam et l'ex-sosie libre",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le sosie est devenu président. Moi, je suis resté à neuf. Je ne parle plus, par sécurité.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, Sam et l'ex-sosie libre [Sam: 9] [Monsieur Ferreira: 400]"
+  }
+ ]
+}

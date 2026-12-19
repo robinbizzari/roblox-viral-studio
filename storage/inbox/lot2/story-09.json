@@ -1,0 +1,240 @@
+{
+ "title": "L'air payant",
+ "hook": "Dans cette ville, on paie l'air qu'on respire. Il me reste trente secondes de crédit.",
+ "hooks": [
+  "Dans cette ville, on paie l'air qu'on respire. Il me reste trente secondes de crédit.",
+  "J'ai fait mon contrôle de maths en apnée.",
+  "Les riches respirent fort exprès. Juste pour nous narguer."
+ ],
+ "rule": "chaque respiration est facturée ; quand ton crédit tombe à zéro, tu dois retenir ton souffle",
+ "protagonist": "Sam, 30 secondes de crédit d'air",
+ "problem": "Sam doit économiser chaque respiration alors que les riches respirent comme des aspirateurs",
+ "progression": "apnées absurdes, riches qui gaspillent l'air, découverte du compteur truqué",
+ "reveal": "l'air est gratuit : la mairie a juste installé des compteurs pour faire payer",
+ "conclusion": "Sam débranche le compteur central, toute la ville respire un grand coup",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "des compteurs de secondes d'air flottent au-dessus des têtes",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, on paie l'air qu'on respire. Il me reste trente secondes de crédit.",
+   "emotion": "surprise",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, des compteurs de secondes d'air flottent au-dessus des têtes [Sam: 30 s] [Yanis: 2 min]"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le riche",
+    "Sam"
+   ],
+   "action": "un riche respire très fort devant Sam",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le riche",
+     "line": "Mmmh. L'air de luxe. Tu sens, le pauvre ? Ah non, tu peux pas."
+    }
+   ],
+   "narration": "Les riches, eux, respirent super fort. Exprès. Devant nous.",
+   "emotion": "colère",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, un riche respire très fort devant Sam [Sam: 28 s] [Le riche: 10 ans]"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 6,
+   "location": "salle de classe",
+   "characters": [
+    "Sam",
+    "La prof"
+   ],
+   "action": "Sam est rouge, en apnée",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "La prof",
+     "line": "Sam, respire ! Ah non. Bon, débrouille-toi."
+    }
+   ],
+   "narration": "J'ai fait mon contrôle de maths en apnée. J'ai eu deux. Et une couleur violette.",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, Sam est rouge, en apnée [Sam: 25 s] [La prof: 1 an]"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 6,
+   "location": "cuisine",
+   "characters": [
+    "Maman",
+    "Sam"
+   ],
+   "action": "la mère interdit de rire",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Maman",
+     "line": "Ici on ne rit pas, on ne soupire pas, et on ne souffle pas les bougies. T'as compris, gros poumon ?"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, la mère interdit de rire [Sam: 25 s] [Maman: 3 min]"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire inaugure une machine à air",
+   "camera": "gros plan",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Respirez mieux, respirez cher."
+    }
+   ],
+   "narration": "Le maire a lancé l'air premium. Quatre-vingt-dix-neuf euros la bouffée. Goût fraise.",
+   "emotion": "suspense",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le maire inaugure une machine à air [Le maire: illimité]"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam"
+   ],
+   "action": "le compteur de Sam arrive à zéro, il étouffe",
+   "camera": "gros plan, secousse",
+   "dialogue": [],
+   "narration": "Un jour, mon compteur est tombé à zéro. J'étais au milieu de la rue.",
+   "emotion": "panique",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, le compteur de Sam arrive à zéro, il étouffe [Sam: 0 s]"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 6,
+   "location": "rue",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam respire quand même, rien ne se passe",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et j'ai respiré quand même. Rien. Aucune amende. Aucune alarme. Juste de l'air.",
+   "emotion": "révélation",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue, Sam respire quand même, rien ne se passe [Sam: 0 s] [Yanis: 1 min]"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Le maire",
+    "Le boulanger"
+   ],
+   "action": "le maire rit en comptant de l'argent",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "L'air a toujours été gratuit, imbécile. Les compteurs, c'est juste des panneaux avec des chiffres."
+    }
+   ],
+   "narration": "",
+   "emotion": "choc",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, le maire rit en comptant de l'argent [Le maire: illimité]"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 6,
+   "location": "bureau",
+   "characters": [
+    "Sam",
+    "Yanis"
+   ],
+   "action": "Sam et Yanis trouvent la prise du compteur central",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Alors on a trouvé le compteur central. Une grosse prise. Derrière une plante.",
+   "emotion": "tension",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau, Sam et Yanis trouvent la prise du compteur central [Sam: 0 s] [Yanis: 1 min]"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Sam",
+    "Yanis",
+    "Maman"
+   ],
+   "action": "tous les compteurs s'éteignent, les gens respirent",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "On l'a débranché. Et toute la ville a respiré un grand coup.",
+   "emotion": "joie",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "flash blanc",
+   "visual_prompt": "rue en plein jour, tous les compteurs s'éteignent, les gens respirent"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 6,
+   "location": "rue en plein jour",
+   "characters": [
+    "Le maire"
+   ],
+   "action": "le maire essaie de vendre de l'air fraise, personne n'achète",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "Le maire",
+     "line": "Air fraise ! Air fraise ! Bande d'ingrats, je vous retiens tous !"
+    }
+   ],
+   "narration": "",
+   "emotion": "comique",
+   "sound_effects": [],
+   "transition": "fondu au noir",
+   "visual_prompt": "rue en plein jour, le maire essaie de vendre de l'air fraise, personne n'achète [Le maire: 0 €]"
+  }
+ ]
+}
