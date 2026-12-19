@@ -85,7 +85,7 @@ def sfx(name, dur=1.2):
 
 # ---------- rendu ----------
 def main(job_path):
-    job = json.load(open(job_path))
+    job = json.load(open(job_path, encoding="utf-8"))
     sc, cast, fps = job["scene"], {k: look(v) for k, v in job["cast"].items()}, job.get("fps", 30)
     bgfn, fgfn, mood = location(sc["location"])
     cam_txt = sc["camera"].lower(); act = (sc["action"] + " " + sc["visual_prompt"]).lower()
@@ -209,12 +209,12 @@ def main(job_path):
 
     # sous-titres SRT (relatifs à la scène ; l'assemblage les décale)
     def ts(x): h, r_ = divmod(x, 3600); m, s = divmod(r_, 60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
-    with open(job["srt"], "w") as fsrt:
+    with open(job["srt"], "w", encoding="utf-8") as fsrt:
         for i, ln in enumerate(lines, 1):
             who = "" if ln["who"].lower() in NARR else f"{ln['who']} : "
             fsrt.write(f"{i}\n{ts(ln['t0'])} --> {ts(ln['t1'])}\n{who}{ln['text']}\n\n")
     json.dump({"duration": total, "frames": nframes, "lines": [{k: l[k] for k in ("who", "text", "t0", "t1")} for l in lines],
-               "visible": visible, "location_preset": bgfn.__name__, "mood": mood, "max_subtitle_width": max_sub_w}, open(job["meta"], "w"), ensure_ascii=False, indent=1)
+               "visible": visible, "location_preset": bgfn.__name__, "mood": mood, "max_subtitle_width": max_sub_w}, open(job["meta"], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"ok": True, "duration": total}))
 
 if __name__ == "__main__":

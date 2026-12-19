@@ -24,7 +24,14 @@ export type QC = { ok: boolean; checks: { name: string; ok: boolean; detail: str
 async function py(script: string, job: object, dir: string) {
   const jp = join(dir, `${script.replace(".py", "")}-job.json`); writeFileSync(jp, JSON.stringify(job));
   // ponytail: 20 min max par appel ; un rendu ne tourne jamais indéfiniment
-  const { stdout } = await run(PY, [join(ENGINE, script), jp], { cwd: ENGINE, timeout: 20 * 60_000, maxBuffer: 16 << 20 });
+  let stdout: string;
+  try {
+    ({ stdout } = await run(PY, [join(ENGINE, script), jp], { cwd: ENGINE, timeout: 20 * 60_000, maxBuffer: 16 << 20, env: { ...process.env, PYTHONUTF8: "1", PYTHONIOENCODING: "utf-8" } }));
+  } catch (e) {
+    // on remonte la vraie erreur Python (dernières lignes), pas seulement « Command failed »
+    const err = e as Error & { stderr?: string };
+    throw new Error(`${script} : ${(err.stderr || err.message).trim().split("\n").slice(-6).join(" | ")}`);
+  }
   return JSON.parse(stdout.trim().split("\n").pop()!);
 }
 

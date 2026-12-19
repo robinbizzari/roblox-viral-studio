@@ -24,13 +24,13 @@ def music(total):
     return mus
 
 def main(path):
-    job = json.load(open(path)); errors = []
+    job = json.load(open(path, encoding="utf-8")); errors = []
     clips = job["clips"]
     missing = [c["mp4"] for c in clips if not os.path.exists(c["mp4"])]
     if missing: raise SystemExit(json.dumps({"ok": False, "error": f"clips manquants : {missing}"}))
     tmp = tempfile.mkdtemp()
     lst = os.path.join(tmp, "list.txt")
-    with open(lst, "w") as f:
+    with open(lst, "w", encoding="utf-8") as f:
         for c in clips: f.write(f"file '{os.path.abspath(c['mp4']).replace(os.sep, '/')}'\n")  # Windows : barres obliques pour ffmpeg
     joined = os.path.join(tmp, "joined.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", joined], check=True)
@@ -53,12 +53,12 @@ def main(path):
     for c in clips:
         d = float(probe(c["mp4"])["format"]["duration"])
         if os.path.exists(c["srt"]):
-            for block in open(c["srt"]).read().strip().split("\n\n"):
+            for block in open(c["srt"], encoding="utf-8").read().strip().split("\n\n"):
                 ls = block.split("\n")
                 if len(ls) >= 3:
                     a, b = ls[1].split(" --> "); out.append(f"{idx}\n{fmt(parse_t(a) + off)} --> {fmt(parse_t(b) + off)}\n" + "\n".join(ls[2:])); idx += 1
         off += d
-    open(job["srt"], "w").write("\n\n".join(out) + "\n")
+    open(job["srt"], "w", encoding="utf-8").write("\n\n".join(out) + "\n")
     print(json.dumps(qc(job["out"], job["srt"], off, job.get("expect_black", 1.0))))
 
 def qc(mp4, srt, expected, expect_black):
@@ -81,7 +81,7 @@ def qc(mp4, srt, expected, expect_black):
         mean = re.search(r"mean_volume: (-?[\d.]+)", vd); mx = re.search(r"max_volume: (-?[\d.]+)", vd)
         mean, mx = (float(mean.group(1)) if mean else -99), (float(mx.group(1)) if mx else -99)
         add("Volume cohérent", -28 <= mean <= -8 and mx <= 0, f"moyen {mean} dB, crête {mx} dB")
-    n_sub = open(srt).read().count(" --> ") if os.path.exists(srt) else 0
+    n_sub = open(srt, encoding="utf-8").read().count(" --> ") if os.path.exists(srt) else 0
     add("Sous-titres présents", n_sub > 0, f"{n_sub} sous-titres")
     return {"ok": all(c["ok"] for c in checks), "checks": checks}
 

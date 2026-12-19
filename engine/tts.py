@@ -18,11 +18,14 @@ def resample(a, sr):
     return np.interp(np.linspace(0, len(a) - 1, int(len(a) * SR / sr)), np.arange(len(a)), a) if sr != SR else a
 
 def piper(text, v):
+    model = os.path.join(PIPER, f"{v['model']}.onnx")
+    if not os.path.exists(model): raise SystemExit(f"Voix introuvable : {model} — relance scripts/setup-engine (sh ou ps1)")
     with tempfile.TemporaryDirectory() as d:
         out = os.path.join(d, "t.wav")
         cmd = [sys.executable, "-m", "piper", "-m", os.path.join(PIPER, f"{v['model']}.onnx"), "-f", out, "--length-scale", str(v.get("speed", 1.0))]
         if v.get("speaker") is not None: cmd += ["-s", str(v["speaker"])]
-        subprocess.run(cmd, input=text.encode("utf-8"), check=True, capture_output=True)
+        r = subprocess.run(cmd, input=text.encode("utf-8"), capture_output=True, env={**os.environ, "PYTHONUTF8": "1"})
+        if r.returncode: raise SystemExit(f"Piper a échoué ({v['model']}) : {r.stderr.decode('utf-8', 'replace')[-800:]}")
         with wave.open(out) as w:
             sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     return resample(a, sr)
@@ -44,14 +47,14 @@ def main(path):
         if isinstance(v, list): v = {"engine": "kokoro", "blend": v, "speed": ln.get("speed", 1.0)}  # ancien format
         key = hashlib.sha1(json.dumps([ln["text"], v], sort_keys=True).encode()).hexdigest()[:12]
         wav, tag = os.path.join(out, f"{ln['id']}.wav"), os.path.join(out, f"{ln['id']}.key")
-        if not (os.path.exists(wav) and os.path.exists(tag) and open(tag).read() == key):
+        if not (os.path.exists(wav) and os.path.exists(tag) and open(tag, encoding="utf-8").read() == key):
             a = kokoro(ln["text"], v) if v.get("engine") == "kokoro" else piper(ln["text"], v)
             idx = np.where(np.abs(a) > 0.01)[0]
             if len(idx): a = a[max(idx[0] - 300, 0): idx[-1] + 1500]
             a = a / max(1e-6, np.abs(a).max()) * 0.9
             with wave.open(wav, "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
-            open(tag, "w").write(key)
+            open(tag, "w", encoding="utf-8").write(key)
         with wave.open(wav) as w: durs[ln["id"]] = w.getnframes() / w.getframerate()
     print(json.dumps({"durations": durs}))
 
