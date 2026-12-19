@@ -116,3 +116,78 @@ export function checkBudget(d: DatabaseSync, pid: number, estimateEur: number) {
   if (sp.project + estimateEur > Number(s.budget_video_eur)) throw new Error(`Budget par vidéo dépassé (${(sp.project + estimateEur).toFixed(2)} € > ${s.budget_video_eur} €)`);
   if (sp.day + estimateEur > Number(s.budget_day_eur)) throw new Error(`Budget quotidien dépassé (${(sp.day + estimateEur).toFixed(2)} € > ${s.budget_day_eur} €)`);
 }
+
+// ---------- apprentissage : ce qui marche → l'IA s'adapte ----------
+export type Perf = { id: number; title: string; territory: string | null; mechanic: string | null; hook: string | null; duration: string | null; views: number; score: number; engagement: number | null; completion: number | null };
+export type Learnings = { ready: boolean; n: number; median: number | null; perfs: Perf[]; winners: Perf[]; losers: Perf[]; dims: Record<string, { key: string; n: number; ratio: number }[]>; brief: string };
+
+const median = (xs: number[]) => { const s = [...xs].sort((a, b) => a - b); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
+export const MIN_FOR_LEARNING = 3;
+
+/**
+ * Score d'une vidéo = vues au dernier relevé / médiane des vidéos du compte (1 = vidéo typique).
+ * Bonus léger si l'engagement ou la complétion sont connus et au-dessus de la médiane. Rien n'est estimé quand la donnée manque.
+ */
+export function learnings(d: DatabaseSync): Learnings {
+  const pubs = listPublications(d).map((p) => ({ p, l: latest(p.snaps) })).filter((x) => x.l?.views != null);
+  const med = median(pubs.map((x) => x.l!.views!));
+  const engs = pubs.map((x) => rates(x.l).engagement).filter((v): v is number => v != null);
+  const comps = pubs.map((x) => x.l!.completion_rate).filter((v): v is number => v != null);
+  const mE = median(engs), mC = median(comps);
+  const perfs: Perf[] = pubs.map(({ p, l }) => {
+    const eng = rates(l).engagement, comp = l!.completion_rate;
+    let score = med ? l!.views! / med : 1;
+    if (eng != null && mE) score *= Math.min(1.3, Math.max(0.7, Math.sqrt(eng / mE)));
+    if (comp != null && mC) score *= Math.min(1.3, Math.max(0.7, Math.sqrt(comp / mC)));
+    return { id: p.id, title: p.title ?? p.url, territory: p.territory, mechanic: p.mechanic, hook: p.hook_type || null, duration: p.duration_s == null ? null : p.duration_s < 55 ? "< 55 s" : p.duration_s <= 90 ? "55–90 s" : "> 90 s", views: l!.views!, score, engagement: eng, completion: comp };
+  }).sort((a, b) => b.score - a.score);
+  const dim = (k: "territory" | "mechanic" | "hook" | "duration") => {
+    const m = new Map<string, number[]>();
+    for (const x of perfs) if (x[k]) m.set(x[k]!, [...(m.get(x[k]!) ?? []), x.score]);
+    return [...m.entries()].map(([key, s]) => ({ key, n: s.length, ratio: s.reduce((a, b) => a + b, 0) / s.length })).sort((a, b) => b.ratio - a.ratio);
+  };
+  const dims = { territory: dim("territory"), mechanic: dim("mechanic"), hook: dim("hook"), duration: dim("duration") };
+  const ready = perfs.length >= MIN_FOR_LEARNING;
+  const k = Math.max(1, Math.floor(perfs.length / 3));
+  const winners = ready ? perfs.slice(0, k) : [], losers = ready ? perfs.slice(-k) : [];
+  const fmt = (x: Perf) => `« ${x.title} » (×${x.score.toFixed(1)} ; ${[x.territory, x.mechanic, x.hook && `accroche : ${x.hook}`, x.duration].filter(Boolean).join(" ; ")})`;
+  const solid = (rows: { key: string; n: number; ratio: number }[]) => rows.filter((r) => r.n >= 2);
+  const brief = !ready ? "" : [
+    `Retours de nos ${perfs.length} vidéos publiées (score 1 = vidéo typique du compte).`,
+    `Ce qui a le mieux marché : ${winners.map(fmt).join(" ; ")}.`,
+    `Ce qui a le moins marché : ${losers.map(fmt).join(" ; ")}.`,
+    ...(["territory", "mechanic", "hook", "duration"] as const).map((key) => {
+      const r = solid(dims[key]); if (!r.length) return "";
+      return `Par ${{ territory: "territoire", mechanic: "mécanique", hook: "type d'accroche", duration: "durée" }[key]} : ${r.map((x) => `${x.key} ×${x.ratio.toFixed(1)} (n=${x.n})`).join(", ")}.`;
+    }).filter(Boolean),
+    "Consigne : environ 7 idées sur 10 reprennent les mécanismes qui marchent (sans copier les histoires), 3 sur 10 explorent autre chose. Évite ce qui a échoué plusieurs fois. Ce sont des tendances, pas des certitudes.",
+  ].join("\n");
+  return { ready, n: perfs.length, median: med, perfs, winners, losers, dims, brief };
+}
+
+/** Classement des idées corrigé par les performances passées (± 10 points max), seulement sur des tendances vues au moins 2 fois. */
+export function adjustedTotal(total: number, idea: { territory: string; mechanic: string }, L: Learnings) {
+  if (!L.ready) return total;
+  let bonus = 0;
+  for (const [rows, v] of [[L.dims.territory, idea.territory], [L.dims.mechanic, idea.mechanic]] as const) {
+    const r = rows.find((x) => x.n >= 2 && x.key === v);
+    if (r) bonus += Math.max(-5, Math.min(5, (r.ratio - 1) * 5));
+  }
+  return Math.round(total + bonus);
+}
+
+/** Import CSV des statistiques (export TikTok Studio ou tableau perso). Colonnes : url, date, relevé, vues, likes, commentaires, partages, favoris, durée moyenne, complétion, abonnés. */
+export function importStatsCsv(d: DatabaseSync, text: string, parse: (t: string) => Record<string, string>[]) {
+  const ALIAS: Record<string, string> = { lien: "url", link: "url", video_link: "url", vues: "views", video_views: "views", "j'aime": "likes", jaime: "likes", commentaires: "comments", partages: "shares", favoris: "saves", duree_moyenne: "avg_watch_s", average_watch_time: "avg_watch_s", completion: "completion_rate", taux_de_completion: "completion_rate", abonnes: "new_followers", nouveaux_abonnes: "new_followers", releve: "checkpoint", date: "published_at" };
+  let ok = 0; const errors: string[] = [];
+  parse(text).forEach((raw, i) => {
+    const row = Object.fromEntries(Object.entries(raw).map(([k, v]) => [ALIAS[k] ?? k, v]));
+    try {
+      const url = String(row.url ?? "").trim();
+      let pub = (d.prepare("SELECT id FROM publications WHERE url = ?").get(url) as { id: number } | undefined)?.id;
+      if (!pub) pub = addPublication(d, { url, published_at: row.published_at || new Date().toISOString().slice(0, 10) });
+      addSnapshot(d, pub, row.checkpoint || "autre", row); ok++;
+    } catch (e) { errors.push(`ligne ${i + 2} : ${(e as Error).message}`); }
+  });
+  return { ok, errors };
+}

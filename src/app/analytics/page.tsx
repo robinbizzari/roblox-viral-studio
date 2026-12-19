@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { db, listProjects } from "@/database/db";
-import { listPublications, latest, at, rates, compare, CHECKPOINTS } from "@/modules/analytics";
-import { addPublicationAction, addSnapshotAction } from "./actions";
+import { listPublications, latest, at, rates, compare, learnings, CHECKPOINTS, MIN_FOR_LEARNING } from "@/modules/analytics";
+import { addPublicationAction, addSnapshotAction, importStatsAction } from "./actions";
 
 export const dynamic = "force-dynamic";
 const NA = <span className="muted">indisponible</span>;
@@ -36,7 +36,7 @@ function Bars({ title, rows }: { title: string; rows: { key: string; n: number; 
 export default async function Analytics({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const q = await searchParams;
   const d = db();
-  const pubs = listPublications(d), cmp = compare(d), projects = listProjects(d);
+  const pubs = listPublications(d), cmp = compare(d), projects = listProjects(d), L = learnings(d);
   return (
     <>
       <h1>Analytics</h1>
@@ -63,6 +63,20 @@ export default async function Analytics({ searchParams }: { searchParams: Promis
           <button disabled={!pubs.length}>Ajouter</button>
         </form>
       </div>
+      <form action={importStatsAction} className="card" style={{ marginTop: 12, display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}>
+        <b>Importer des stats (CSV)</b><input type="file" name="csv" accept=".csv,text/csv" required /><button>Importer</button>
+        <small className="muted">colonnes : url ou lien, relevé (1h/24h/7j), vues, likes, commentaires, partages, favoris, durée moyenne, complétion, abonnés</small>
+      </form>
+      <h2>Ce qui marche, ce qui ne marche pas</h2>
+      {!L.ready ? <p className="muted">L'analyse démarre à {MIN_FOR_LEARNING} vidéos avec des vues ({L.n} pour l'instant). Avant, ce serait du hasard.</p> : (
+        <div className="row">
+          <div className="card" style={{ flex: 1, minWidth: 280 }}><b style={{ color: "var(--ok)" }}>Au-dessus de la moyenne</b>
+            <ul style={{ paddingLeft: 18, marginBottom: 0 }}>{L.winners.map((x) => <li key={x.id}>{x.title} — ×{x.score.toFixed(1)} <span className="muted">({[x.territory, x.mechanic, x.hook].filter(Boolean).join(" · ")})</span></li>)}</ul></div>
+          <div className="card" style={{ flex: 1, minWidth: 280 }}><b style={{ color: "var(--bad)" }}>En dessous</b>
+            <ul style={{ paddingLeft: 18, marginBottom: 0 }}>{L.losers.map((x) => <li key={x.id}>{x.title} — ×{x.score.toFixed(1)} <span className="muted">({[x.territory, x.mechanic, x.hook].filter(Boolean).join(" · ")})</span></li>)}</ul></div>
+          <details className="card" style={{ flexBasis: "100%" }}><summary>Consigne envoyée à l'IA pour les prochaines idées</summary><pre style={{ whiteSpace: "pre-wrap", fontSize: 12 }}>{L.brief}</pre></details>
+        </div>
+      )}
       <h2>Publications ({pubs.length})</h2>
       <table>
         <thead><tr><th>Vidéo</th><th>Vues 1 h</th><th>Vues 24 h</th><th>Vues 7 j</th><th>Engagement</th><th>Complétion</th><th>Durée moy.</th><th>Abonnés</th></tr></thead>

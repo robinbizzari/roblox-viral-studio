@@ -38,3 +38,26 @@ test("paramètres et budgets", () => {
   assert.throws(() => checkBudget(d, pid, 1.5), /quotidien/);
   checkBudget(d, pid, 0.5);
 });
+
+test("apprentissage : rien avant 3 vidéos, puis gagnants/perdants et consigne pour l'IA", async () => {
+  const { learnings, adjustedTotal, importStatsCsv } = await import("../src/modules/analytics.ts");
+  const { parseCsv } = await import("../src/modules/editorial.ts");
+  const d = openDb(":memory:");
+  const mk = (title: string, territory: string, views: string, hook: string) => {
+    const pid = createProject(d, { title, territory });
+    const pub = addPublication(d, { project_id: pid, url: `https://t.tk/${title}`, published_at: "2026-12-19", hook_type: hook });
+    addSnapshot(d, pub, "24h", { views });
+  };
+  mk("A", "Économie et systèmes sociaux", "10000", "injustice"); mk("B", "Économie et systèmes sociaux", "8000", "injustice");
+  assert.equal(learnings(d).ready, false, "2 vidéos : trop tôt pour conclure");
+  assert.equal(learnings(d).brief, "");
+  mk("C", "Mystères et histoires cachées", "1000", "anomalie"); mk("D", "Mystères et histoires cachées", "1500", "anomalie");
+  const L = learnings(d);
+  assert.equal(L.ready, true); assert.equal(L.winners[0].title, "A"); assert.equal(L.losers[0].title, "C");
+  assert.match(L.brief, /Économie et systèmes sociaux ×/); assert.match(L.brief, /7 idées sur 10/);
+  assert.ok(adjustedTotal(80, { territory: "Économie et systèmes sociaux", mechanic: "x" }, L) > 80);
+  assert.ok(adjustedTotal(80, { territory: "Mystères et histoires cachées", mechanic: "x" }, L) < 80);
+  assert.ok(adjustedTotal(80, { territory: "Mystères et histoires cachées", mechanic: "x" }, L) >= 75, "correction plafonnée");
+  const r = importStatsCsv(d, "Lien;Vues;J'aime;Relevé\nhttps://t.tk/A;20000;900;7j\nhttps://t.tk/E;500;10;24h", parseCsv);
+  assert.equal(r.ok, 2); assert.equal(learnings(d).n, 5);
+});

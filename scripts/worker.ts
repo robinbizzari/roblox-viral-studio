@@ -13,7 +13,7 @@ import { openDb } from "../src/database/db.ts";
 if (existsSync(".env")) for (const l of readFileSync(".env", "utf8").split(/\r?\n/)) { const m = /^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$/.exec(l); if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, ""); }
 import { renderScene, missingScenes, assemble } from "../src/modules/production.ts";
 import { getStory, produceFromIdea, generateIdeas, topIdeas } from "../src/modules/editorial.ts";
-import { getSettings } from "../src/modules/analytics.ts";
+import { getSettings, learnings, adjustedTotal } from "../src/modules/analytics.ts";
 import { textProvider } from "../src/providers/text/index.ts";
 
 const [cmd, p, s] = process.argv.slice(2);
@@ -46,9 +46,11 @@ try {
   }
   if (cmd === "daily") {
     const prov = textProvider(s), n = Math.max(1, Math.min(10, Number(p) || 2));
-    const batch = await generateIdeas(d, prov, "Lot automatique du jour", 10);
-    console.log(`${new Date().toISOString()} lot ${batch} (${prov.name}) : production des ${n} meilleures idées`);
-    for (const r of topIdeas(d, batch, n)) {
+    const L = learnings(d); // les résultats des vidéos publiées orientent les idées et le classement
+    const batch = await generateIdeas(d, prov, ["Lot automatique du jour.", L.brief].filter(Boolean).join("\n"), 10);
+    console.log(`${new Date().toISOString()} lot ${batch} (${prov.name}) : ${L.ready ? `adapté aux résultats de ${L.n} vidéos` : "pas encore assez de stats pour s'adapter"} — production des ${n} meilleures idées`);
+    const best = topIdeas(d, batch, 10).map((r) => ({ ...r, adj: adjustedTotal(r.total, r.idea, L) })).sort((a, b) => b.adj - a.adj).slice(0, n);
+    for (const r of best) {
       try { pid = await produceFromIdea(d, prov, r.id); console.log(`idée ${r.id} (${r.total}/100) → production ${pid}`); await full(); }
       catch (e) { console.error(`idée ${r.id} : ${(e as Error).message}`); } // une erreur n'arrête pas le lot
     }

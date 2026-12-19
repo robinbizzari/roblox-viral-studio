@@ -2,7 +2,8 @@
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { db } from "@/database/db";
-import { addPublication, addSnapshot } from "@/modules/analytics";
+import { addPublication, addSnapshot, importStatsCsv } from "@/modules/analytics";
+import { parseCsv } from "@/modules/editorial";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "");
 
@@ -16,4 +17,12 @@ export async function addSnapshotAction(f: FormData) {
   try { addSnapshot(db(), Number(str(f, "pub")), str(f, "checkpoint"), Object.fromEntries(f.entries())); }
   catch (e) { redirect(`/analytics?err=${encodeURIComponent((e as Error).message)}`); }
   revalidatePath("/", "layout"); redirect("/analytics");
+}
+
+export async function importStatsAction(f: FormData) {
+  const file = f.get("csv");
+  if (!(file instanceof File) || !file.size) redirect(`/analytics?err=${encodeURIComponent("Choisis un fichier CSV")}`);
+  const r = importStatsCsv(db(), await (file as File).text(), parseCsv);
+  revalidatePath("/", "layout");
+  redirect(r.errors.length ? `/analytics?err=${encodeURIComponent(`${r.ok} relevés importés, ${r.errors.length} erreurs : ${r.errors.slice(0, 3).join(" ; ")}`)}` : "/analytics");
 }

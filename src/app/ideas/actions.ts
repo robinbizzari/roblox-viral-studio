@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { db } from "@/database/db";
 import { generateIdeas, saveIdeaBatch, produceFromIdea, addResearchVideo, importResearchCsv, saveStory } from "@/modules/editorial";
 import { textProvider } from "@/providers/text";
+import { learnings } from "@/modules/analytics";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "");
 const back = (path: string, err?: unknown, extra = ""): never => {
@@ -14,7 +15,7 @@ const back = (path: string, err?: unknown, extra = ""): never => {
 
 export async function generateAction(f: FormData) {
   let id: number;
-  try { id = await generateIdeas(db(), textProvider(str(f, "provider")), str(f, "brief"), Math.max(10, Math.min(30, Number(str(f, "n")) || 10))); }
+  try { id = await generateIdeas(db(), textProvider(str(f, "provider")), [str(f, "brief"), f.has("learn") ? learnings(db()).brief : ""].filter(Boolean).join("\n"), Math.max(10, Math.min(30, Number(str(f, "n")) || 10))); }
   catch (e) { return back("/ideas", e); }
   back(`/ideas`, undefined, `?batch=${id}`);
 }

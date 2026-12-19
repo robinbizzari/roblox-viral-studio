@@ -71,6 +71,8 @@ Ou depuis la page d'une production : **Tout produire**, **Régénérer** une sc�
 
 À la main : `npm run worker -- daily 2 gemini`. Sans clé Gemini, le générateur hors ligne prend le relais, mais ses histoires sont courtes (≈ 20 s) et le contrôle qualité les refuse.
 
+**Boucle d'apprentissage** : saisis ou importe (CSV) les stats de tes vidéos dans Analytics. Dès 3 vidéos avec des vues, l'appli calcule ce qui marche (vues par rapport à la vidéo typique du compte, corrigées par l'engagement et la complétion si tu les donnes). Elle l'envoie à l'IA pour les idées suivantes (7 sur 10 reprennent ce qui marche, 3 sur 10 explorent), et favorise ces idées au classement (± 10 points maximum).
+
 Voix par défaut : Piper (celles de la Partie 1 publiée). Dans un scénario, `[Nom: valeur]` dans `visual_prompt` affiche un statut au-dessus de la tête d'un personnage.
 
 ## `prototype/`

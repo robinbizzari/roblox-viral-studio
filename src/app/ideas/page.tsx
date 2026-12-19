@@ -2,6 +2,7 @@ import Link from "next/link";
 import { db } from "@/database/db";
 import { listBatches, listIdeas, topIdeas, type IdeaRow } from "@/modules/editorial";
 import { textProviders } from "@/providers/text";
+import { learnings } from "@/modules/analytics";
 import { CRITERIA, CRITERIA_LABEL, type Criterion } from "@/schemas/editorial";
 import { generateAction, importIdeasAction, produceAction } from "./actions";
 import { autoAction } from "../production/render-actions";
@@ -43,6 +44,7 @@ export default async function Ideas({ searchParams }: { searchParams: Promise<Re
   const rows = batchId ? listIdeas(d, batchId) : [];
   const top = batchId ? topIdeas(d, batchId) : [];
   const providers = textProviders().map((p) => p.name);
+  const L = learnings(d);
   return (
     <>
       <h1>Laboratoire d'idées</h1>
@@ -54,6 +56,8 @@ export default async function Ideas({ searchParams }: { searchParams: Promise<Re
           <label>Consigne (facultatif)<input name="brief" placeholder="ex. plus de mystère, un univers partagé…" /></label>
           <label>Nombre d'idées<input name="n" type="number" min={10} max={30} defaultValue={10} /></label>
           <label>Fournisseur<select name="provider">{providers.map((p) => <option key={p}>{p}</option>)}</select></label>
+          <label style={{ display: "flex", gap: 8, alignItems: "center" }}><input type="checkbox" name="learn" defaultChecked={L.ready} disabled={!L.ready} />
+            {L.ready ? `S'adapter aux résultats de mes ${L.n} vidéos` : `Adaptation aux résultats : dès 3 vidéos avec des stats (${L.n} pour l'instant)`}</label>
           <button>Générer</button>
           {!providers.includes("gemini") && <small className="muted">Ajoute GEMINI_API_KEY dans .env pour des idées écrites par un vrai modèle. En attendant, le générateur hors ligne assemble des gabarits.</small>}
         </form>
