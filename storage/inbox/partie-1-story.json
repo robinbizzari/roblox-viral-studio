@@ -1,0 +1,405 @@
+{
+ "title": "Dans cette ville — Partie 1 (moyenne au-dessus de la tête)",
+ "hook": "Dans cette ville, ta moyenne s'affiche au-dessus de ta tête. Et hier… la mienne a changé toute seule.",
+ "hooks": [
+  "Dans cette ville, ta moyenne s'affiche au-dessus de ta tête. Et hier… la mienne a changé toute seule.",
+  "Dans cette ville, sous 5 de moyenne, c'est la prison.",
+  "Mon prof de maths cache sa moyenne sous un chapeau. J'ai découvert pourquoi."
+ ],
+ "rule": "ta moyenne s'affiche au-dessus de ta tête ; sous 10 tu n'as droit à rien, sous 5 c'est la prison",
+ "protagonist": "un lycéen qui a 7 de moyenne",
+ "problem": "il est traité comme un moins que rien et son prof de maths l'humilie",
+ "progression": "le héros révèle la note cachée du prof, qui est arrêté, puis découvre que quelqu'un truque les moyennes",
+ "reveal": "le proviseur modifie les moyennes de toute la ville avec une tablette secrète",
+ "conclusion": "le héros, descendu à 4, fuit vers la salle zéro (suite en partie 2)",
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "duration": 3.1,
+   "location": "rue du quartier",
+   "characters": [
+    "héros"
+   ],
+   "action": "street",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Dans cette ville, ta moyenne s'affiche au-dessus de ta tête.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "rue du quartier, style blocs 3D"
+  },
+  {
+   "scene_id": "s02",
+   "duration": 2.0,
+   "location": "rue du quartier, la nuit",
+   "characters": [
+    "héros"
+   ],
+   "action": "hook",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et hier… la mienne a changé toute seule.",
+   "emotion": "tension",
+   "sound_effects": [
+    "glitch"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue du quartier, la nuit, style blocs 3D"
+  },
+  {
+   "scene_id": "s03",
+   "duration": 1.9,
+   "location": "rue du quartier",
+   "characters": [
+    "héros"
+   ],
+   "action": "street",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Mais je reprends depuis le début.",
+   "emotion": "tension",
+   "sound_effects": [
+    "rewind"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue du quartier, style blocs 3D"
+  },
+  {
+   "scene_id": "s04",
+   "duration": 3.5,
+   "location": "cuisine",
+   "characters": [
+    "la mère"
+   ],
+   "action": "kitchen",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "la mère",
+     "line": "Sept ?! Pose ce croissant, sale fils de pute."
+    }
+   ],
+   "narration": "Moi, j'ai sept.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cuisine, style blocs 3D"
+  },
+  {
+   "scene_id": "s05",
+   "duration": 5.2,
+   "location": "boulangerie",
+   "characters": [
+    "le boulanger"
+   ],
+   "action": "bakery",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "le boulanger",
+     "line": "Neuf balles la baguette. Dégage, sale clochard."
+    }
+   ],
+   "narration": "Ici, en dessous de dix, t'as le droit à rien.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "boulangerie, style blocs 3D"
+  },
+  {
+   "scene_id": "s06",
+   "duration": 3.1,
+   "location": "arrêt de bus",
+   "characters": [
+    "héros"
+   ],
+   "action": "bus",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Le bus ? Interdit. Tu cours derrière comme un chien.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "arrêt de bus, style blocs 3D"
+  },
+  {
+   "scene_id": "s07",
+   "duration": 5.6,
+   "location": "prison des moins de cinq",
+   "characters": [
+    "héros"
+   ],
+   "action": "prison",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et en dessous de cinq, c'est illégal. Personne n'est jamais revenu de la prison des moins de cinq.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "prison des moins de cinq, style blocs 3D"
+  },
+  {
+   "scene_id": "s08",
+   "duration": 3.7,
+   "location": "cour du lycée",
+   "characters": [
+    "héros"
+   ],
+   "action": "teachers",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Les profs aussi sont notés. Sport : dix-huit. Anglais : onze.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, style blocs 3D"
+  },
+  {
+   "scene_id": "s09",
+   "duration": 4.4,
+   "location": "salle de maths",
+   "characters": [
+    "héros"
+   ],
+   "action": "bernard",
+   "camera": "zoom",
+   "dialogue": [],
+   "narration": "Et monsieur Bernard, le prof de maths… personne n'a jamais vu sa note.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de maths, style blocs 3D"
+  },
+  {
+   "scene_id": "s10",
+   "duration": 6.3,
+   "location": "piscine municipale",
+   "characters": [
+    "M. Bernard"
+   ],
+   "action": "pool",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "M. Bernard",
+     "line": "C'est pour le soleil."
+    }
+   ],
+   "narration": "Il porte un chapeau haut de forme. Même à la piscine. On est en novembre, gros.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "piscine municipale, style blocs 3D"
+  },
+  {
+   "scene_id": "s11",
+   "duration": 4.9,
+   "location": "salle de maths",
+   "characters": [
+    "M. Bernard"
+   ],
+   "action": "classroom",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "M. Bernard",
+     "line": "Tu finiras caissier, petit enculé."
+    }
+   ],
+   "narration": "Un jour, il me rend ma copie. Deux sur vingt.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de maths, style blocs 3D"
+  },
+  {
+   "scene_id": "s12",
+   "duration": 2.6,
+   "location": "salle de classe, tableau",
+   "characters": [
+    "héros"
+   ],
+   "action": "plan",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Alors avec mes potes, on a préparé un plan.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "salle de classe, tableau, style blocs 3D"
+  },
+  {
+   "scene_id": "s13",
+   "duration": 9.1,
+   "location": "cour du lycée",
+   "characters": [
+    "le photographe"
+   ],
+   "action": "photo",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "le photographe",
+     "line": "Tout le monde sourit !"
+    }
+   ],
+   "narration": "Le jour de la photo de classe, on a caché un ventilateur géant derrière le photographe. J'ai tout mis à fond. Le chapeau s'est envolé.",
+   "emotion": "tension",
+   "sound_effects": [
+    "whoosh"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, style blocs 3D"
+  },
+  {
+   "scene_id": "s14",
+   "duration": 13.1,
+   "location": "cour du lycée",
+   "characters": [
+    "M. Bernard",
+    "les élèves",
+    "policier"
+   ],
+   "action": "reveal",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "les élèves",
+     "line": "Ah le nul !"
+    },
+    {
+     "character": "M. Bernard",
+     "line": "Fermez vos gueules, bande de bâtards !"
+    },
+    {
+     "character": "policier",
+     "line": "Ta gueule, Bernard. T'es en état d'arrestation."
+    }
+   ],
+   "narration": "Et au-dessus de monsieur Bernard, il y avait écrit… Zéro virgule trois. Sauf qu'en dessous de cinq, c'est illégal.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom",
+    "siren"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, style blocs 3D"
+  },
+  {
+   "scene_id": "s15",
+   "duration": 7.7,
+   "location": "cour du lycée, la nuit",
+   "characters": [
+    "M. Bernard"
+   ],
+   "action": "whisper",
+   "camera": "plan moyen",
+   "dialogue": [
+    {
+     "character": "M. Bernard",
+     "line": "Ma vraie moyenne, c'était seize. Quelqu'un change les notes. Cherche la salle zéro."
+    }
+   ],
+   "narration": "Mais pendant qu'on l'embarquait, il m'a chuchoté un truc.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "cour du lycée, la nuit, style blocs 3D"
+  },
+  {
+   "scene_id": "s16",
+   "duration": 11.3,
+   "location": "bureau du proviseur",
+   "characters": [
+    "le proviseur"
+   ],
+   "action": "office",
+   "camera": "zoom",
+   "dialogue": [
+    {
+     "character": "le proviseur",
+     "line": "Toi… t'as rien vu, petit merdeux."
+    }
+   ],
+   "narration": "Le lendemain, le proviseur m'a convoqué. Lui, il a vingt sur vingt. Le seul de toute la ville. Mais pendant une seconde… sa note a buggé. Moins quatre.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom",
+    "glitch"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau du proviseur, style blocs 3D"
+  },
+  {
+   "scene_id": "s17",
+   "duration": 1.6,
+   "location": "bureau du proviseur",
+   "characters": [
+    "héros"
+   ],
+   "action": "tablet",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Il a sorti une tablette.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "bureau du proviseur, style blocs 3D"
+  },
+  {
+   "scene_id": "s18",
+   "duration": 2.2,
+   "location": "rue du quartier",
+   "characters": [
+    "héros"
+   ],
+   "action": "hero_drop",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Et au-dessus de ma tête… Quatre.",
+   "emotion": "tension",
+   "sound_effects": [
+    "boom"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "rue du quartier, style blocs 3D"
+  },
+  {
+   "scene_id": "s19",
+   "duration": 4.0,
+   "location": "couloir du lycée",
+   "characters": [
+    "héros"
+   ],
+   "action": "run",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Les sirènes arrivaient. Il me restait une seule chance : la salle zéro.",
+   "emotion": "tension",
+   "sound_effects": [
+    "siren"
+   ],
+   "transition": "coupe franche",
+   "visual_prompt": "couloir du lycée, style blocs 3D"
+  },
+  {
+   "scene_id": "s20",
+   "duration": 1.7,
+   "location": "écran de fin",
+   "characters": [
+    "héros"
+   ],
+   "action": "end",
+   "camera": "plan moyen",
+   "dialogue": [],
+   "narration": "Abonne-toi pour la partie deux.",
+   "emotion": "curiosité",
+   "sound_effects": [],
+   "transition": "coupe franche",
+   "visual_prompt": "écran de fin, style blocs 3D"
+  }
+ ]
+}

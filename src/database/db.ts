@@ -36,6 +36,30 @@ const MIGRATIONS = [
      url TEXT NOT NULL,
      published_at TEXT NOT NULL,
      views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER);`,
+  `CREATE TABLE research_videos (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     url TEXT NOT NULL UNIQUE,
+     creator TEXT NOT NULL DEFAULT '',
+     concept TEXT NOT NULL DEFAULT '',
+     mechanic TEXT NOT NULL DEFAULT '',
+     posted_at TEXT,
+     views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, creator_followers INTEGER,
+     notes TEXT NOT NULL DEFAULT '',
+     added_at TEXT NOT NULL DEFAULT (datetime('now')));
+   CREATE TABLE idea_batches (
+     id INTEGER PRIMARY KEY AUTOINCREMENT, provider TEXT NOT NULL, brief TEXT NOT NULL DEFAULT '',
+     created_at TEXT NOT NULL DEFAULT (datetime('now')));
+   CREATE TABLE ideas (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     batch_id INTEGER NOT NULL REFERENCES idea_batches(id) ON DELETE CASCADE,
+     data TEXT NOT NULL, total INTEGER NOT NULL,
+     status TEXT NOT NULL DEFAULT 'nouvelle' CHECK (status IN ('nouvelle','trop_proche','utilisee')),
+     similar_to INTEGER, created_at TEXT NOT NULL DEFAULT (datetime('now')));
+   CREATE TABLE stories (
+     project_id INTEGER PRIMARY KEY REFERENCES projects(id) ON DELETE CASCADE,
+     idea_id INTEGER REFERENCES ideas(id) ON DELETE SET NULL,
+     data TEXT NOT NULL, duration_s REAL NOT NULL,
+     updated_at TEXT NOT NULL DEFAULT (datetime('now')));`,
 ];
 
 let cached: DatabaseSync | null = null;
