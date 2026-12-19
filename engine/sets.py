@@ -1,6 +1,7 @@
 """Décors (lieux) et accessoires. Chaque décor : fonction (c, t, mood) ; mood ∈ {"jour", "nuit", "soleil"}."""
 import math
-import cairocffi as cairo
+try: import cairocffi as cairo
+except ImportError: import cairo
 from blocks import *
 
 

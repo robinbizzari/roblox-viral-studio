@@ -6,7 +6,8 @@ Le clip est autonome : on peut régénérer une scène sans toucher aux autres.
 """
 import json, math, random, re, subprocess, sys, wave
 import numpy as np, cv2
-import cairocffi as cairo
+try: import cairocffi as cairo
+except ImportError: import cairo
 from blocks import W, H, hx, ease, back, text, rrect, fill, draw_char
 import sets as S
 

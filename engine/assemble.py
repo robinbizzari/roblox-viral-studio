@@ -31,7 +31,7 @@ def main(path):
     tmp = tempfile.mkdtemp()
     lst = os.path.join(tmp, "list.txt")
     with open(lst, "w") as f:
-        for c in clips: f.write(f"file '{os.path.abspath(c['mp4'])}'\n")
+        for c in clips: f.write(f"file '{os.path.abspath(c['mp4']).replace(os.sep, '/')}'\n")  # Windows : barres obliques pour ffmpeg
     joined = os.path.join(tmp, "joined.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", joined], check=True)
     total = float(probe(joined)["format"]["duration"])

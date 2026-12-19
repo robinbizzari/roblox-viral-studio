@@ -4,7 +4,8 @@ Application locale pour produire des vidéos TikTok « Dans cette ville » en st
 
 ## Lancer
 
-Node 22.13 ou plus récent (SQLite est intégré à Node, rien à compiler).
+Node 22.13 ou plus récent (SQLite est intégré à Node, rien à compiler), Python 3.10 à 3.12, FFmpeg.
+Sous Windows : `winget install OpenJS.NodeJS.LTS Python.Python.3.12 Gyan.FFmpeg Git.Git`, puis `powershell -ExecutionPolicy Bypass -File scripts\setup-engine.ps1` au lieu de `setup-engine.sh`.
 
 ```bash
 npm install

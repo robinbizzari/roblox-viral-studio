@@ -20,7 +20,7 @@ function spawnWorker(args: string[], logDir: string) {
   if (running() >= Number(getSettings(db()).max_parallel)) throw new Error("Limite de générations simultanées atteinte (voir Paramètres).");
   mkdirSync(logDir, { recursive: true });
   const log = openSync(resolve(logDir, "worker.log"), "a");
-  spawn(process.execPath, ["--experimental-strip-types", "--no-warnings", resolve(process.cwd(), "scripts/worker.ts"), ...args], { cwd: process.cwd(), detached: true, stdio: ["ignore", log, log], env: process.env }).unref();
+  spawn(process.execPath, ["--experimental-strip-types", "--no-warnings", resolve(process.cwd(), "scripts/worker.ts"), ...args], { cwd: process.cwd(), detached: true, windowsHide: true, stdio: ["ignore", log, log], env: process.env }).unref();
 }
 
 /** Lance le rendu en arrière-plan : la page se rafraîchit seule. */

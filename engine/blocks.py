@@ -1,5 +1,7 @@
 """Primitives de dessin et personnages en blocs (extraits du prototype, pilotés par des fiches « look »)."""
-import cairocffi as cairo, math, random
+import math, random
+try: import cairocffi as cairo  # Linux / Mac
+except ImportError: import cairo  # Windows : pycairo embarque la bibliothèque cairo
 
 W, H = 1080, 1920
 
