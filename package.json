@@ -9,7 +9,8 @@
     "start": "next start",
     "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts",
     "import": "node --experimental-strip-types --no-warnings scripts/import-export.ts",
-    "claude": "node --experimental-strip-types --no-warnings scripts/claude.ts"
+    "claude": "node --experimental-strip-types --no-warnings scripts/claude.ts",
+    "worker": "node --experimental-strip-types --no-warnings scripts/worker.ts"
   },
   "engines": {
     "node": ">=22.13"

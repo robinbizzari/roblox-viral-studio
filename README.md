@@ -21,8 +21,8 @@ La base est créée dans `storage/studio.db` au premier lancement. Les médias v
 |---|---|
 | 1. Fondations : projet, SQLite, interface, dashboard, gestion des productions | ✅ testée |
 | 2. Création éditoriale : veille, laboratoire d'idées, scénarisation, découpage JSON | ✅ testée |
-| 3. Production : personnages, décors, connecteurs images, vidéos, voix | à faire |
-| 4. Montage : Remotion, FFmpeg, synchronisation, sous-titres, export | à faire |
+| 3. Production : personnages, décors, voix | ✅ testée (connecteurs images/vidéo IA payants : non branchés) |
+| 4. Montage : rendu par scène, synchronisation, sous-titres, SRT, export, contrôle qualité | ✅ testée |
 | 5. Analytics | à faire |
 | 6. Automatisation, coûts, multi-vidéos | à faire |
 
@@ -40,6 +40,24 @@ npm run claude -- list
 ```
 
 `storage/inbox/` contient le premier lot de 20 idées et le scénario complet de « La sirène de 3 h 33 ».
+
+## Phases 3 et 4 : de la scène JSON à la vidéo
+
+```bash
+./scripts/setup-engine.sh            # une fois : Python, voix Kokoro, police
+npm run worker -- full 3             # scènes manquantes + montage de la production 3
+```
+
+Ou depuis la page d'une production : **Tout produire**, **Régénérer** une scène, **Valider** une version, **Assembler**.
+
+- `engine/render_scene.py` rend une scène à partir de son JSON : décor choisi par mots-clés (rue jour/nuit/soleil, chambre, cuisine, classe…), personnages de la bibliothèque, caméra (gros plan, zoom lent, secousse…), accessoires (horloge, réveil, casserole, mot sur le frigo), voix, bruitages, sous-titres mot par mot dans la zone sûre TikTok.
+- `engine/tts.py` : voix Kokoro locales, une par personnage, avec cache.
+- `engine/assemble.py` : concaténation, musique générée, normalisation du volume, SRT global, contrôle qualité (résolution, 30 i/s, durée, audio, écrans noirs, volume, sous-titres). Une production n'est marquée « terminée » que si tous les contrôles passent.
+- Chaque scène garde l'historique de ses versions ; on régénère une scène sans toucher aux autres. Les durées du découpage suivent l'audio réel.
+- Les rendus longs tournent dans un processus séparé (`scripts/worker.ts`), avec 2 tentatives maximum par scène.
+- Coûts : chaque génération est enregistrée (0 € : tout est local).
+
+**Écart assumé avec le cahier des charges** : le montage n'utilise pas Remotion mais le moteur Python + FFmpeg. Remotion aurait demandé de réécrire tout le rendu en React et de piloter Chrome image par image, ce qui est plus lent sur un processeur seul. Le moteur actuel rend une vidéo de 75 s en 4 à 5 minutes.
 
 ## `prototype/`
 

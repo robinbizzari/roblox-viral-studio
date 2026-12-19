@@ -29,5 +29,5 @@ test("projets : création, mise à jour, statistiques, suppression", () => {
 
 test("les migrations ne se rejouent pas", () => {
   const d = openDb(":memory:");
-  assert.equal((d.prepare("PRAGMA user_version").get() as { user_version: number }).user_version, 2);
+  assert.equal((d.prepare("PRAGMA user_version").get() as { user_version: number }).user_version, 3);
 });

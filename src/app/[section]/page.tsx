@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 
 // Sections prévues dans les phases suivantes du cahier des charges.
 const SOON: Record<string, [string, string]> = {
-  library: ["Bibliothèque", "Phase 3 : personnages permanents, décors, voix et sons réutilisables."],
   analytics: ["Analytics", "Phase 5 : relevés à 1 h, 24 h et 7 jours, comparaisons et rapports."],
   settings: ["Paramètres", "Phase 6 : fournisseurs, budgets, tentatives maximales et générations simultanées."],
 };

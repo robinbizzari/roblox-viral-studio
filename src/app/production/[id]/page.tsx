@@ -6,6 +6,7 @@ import { TERRITORIES } from "@/schemas/territories";
 import { updateAction, deleteAction } from "../actions";
 import { getStory } from "@/modules/editorial";
 import { saveStoryAction } from "@/app/ideas/actions";
+import RenderPanel from "./RenderPanel";
 
 export const dynamic = "force-dynamic";
 
@@ -66,6 +67,7 @@ export default async function Production({ params, searchParams }: { params: Pro
           </table>
         </div>
       ) : <p className="muted">Pas encore de scénario. Génère des idées dans le laboratoire, ou colle un scénario JSON ci-dessous.</p>}
+      {st && <RenderPanel pid={p.id} story={st.story} />}
       <details style={{ margin: "16px 0" }}>
         <summary>Modifier le scénario (JSON validé)</summary>
         <form action={saveStoryAction.bind(null, p.id)} className="stack" style={{ maxWidth: "100%", marginTop: 10 }}>

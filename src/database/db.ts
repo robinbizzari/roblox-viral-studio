@@ -60,6 +60,39 @@ const MIGRATIONS = [
      idea_id INTEGER REFERENCES ideas(id) ON DELETE SET NULL,
      data TEXT NOT NULL, duration_s REAL NOT NULL,
      updated_at TEXT NOT NULL DEFAULT (datetime('now')));`,
+  `CREATE TABLE characters (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     name TEXT NOT NULL UNIQUE COLLATE NOCASE,
+     description TEXT NOT NULL DEFAULT '',
+     look TEXT NOT NULL, voice TEXT NOT NULL,
+     created_at TEXT NOT NULL DEFAULT (datetime('now')));
+   CREATE TABLE character_usage (
+     character_id INTEGER NOT NULL REFERENCES characters(id) ON DELETE CASCADE,
+     project_id INTEGER NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+     used_at TEXT NOT NULL DEFAULT (datetime('now')),
+     PRIMARY KEY (character_id, project_id));
+   CREATE TABLE scene_renders (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     project_id INTEGER NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+     scene_id TEXT NOT NULL, version INTEGER NOT NULL,
+     status TEXT NOT NULL CHECK (status IN ('en_cours','ok','echec')),
+     clip_path TEXT, srt_path TEXT, duration_s REAL, meta TEXT, error TEXT,
+     validated INTEGER NOT NULL DEFAULT 0,
+     created_at TEXT NOT NULL DEFAULT (datetime('now')),
+     UNIQUE (project_id, scene_id, version));
+   CREATE TABLE final_renders (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     project_id INTEGER NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+     version INTEGER NOT NULL,
+     status TEXT NOT NULL CHECK (status IN ('en_cours','ok','echec')),
+     path TEXT, srt_path TEXT, qc TEXT, error TEXT,
+     created_at TEXT NOT NULL DEFAULT (datetime('now')));
+   CREATE TABLE costs (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     project_id INTEGER REFERENCES projects(id) ON DELETE SET NULL,
+     provider TEXT NOT NULL, kind TEXT NOT NULL, quantity REAL NOT NULL,
+     estimated_eur REAL NOT NULL DEFAULT 0, actual_eur REAL, request_id TEXT,
+     created_at TEXT NOT NULL DEFAULT (datetime('now')));`,
 ];
 
 let cached: DatabaseSync | null = null;

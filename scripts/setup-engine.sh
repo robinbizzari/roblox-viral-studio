@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Installe le moteur de rendu local (gratuit) : dépendances Python, police Poppins et modèle de voix Kokoro (~340 Mo).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+python3 -m pip install --user cairocffi kokoro-onnx soundfile opencv-python-headless numpy
+mkdir -p storage/models/kokoro ~/.fonts
+for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+  [ -s "storage/models/kokoro/$f" ] || curl -L --fail -o "storage/models/kokoro/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+done
+for w in Black Bold; do
+  [ -s ~/.fonts/Poppins-$w.ttf ] || curl -L --fail -o ~/.fonts/Poppins-$w.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-$w.ttf"
+done
+fc-cache -f >/dev/null 2>&1 || true
+command -v ffmpeg >/dev/null || echo "⚠ Installe aussi ffmpeg (brew install ffmpeg / sudo apt install ffmpeg)"
+echo "Moteur prêt."
